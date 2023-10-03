@@ -13,7 +13,7 @@ You should provide a complete architecture design that shows us the Architecture
 
 # 4. Implemented features (IF)
 
-List all the features implemented in this sprint.
+### List all the features implemented in this sprint.
 
 ### a. 1 functionality that uses at least one sensor in the phone: Map
 
