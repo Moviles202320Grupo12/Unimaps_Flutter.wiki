@@ -16,4 +16,4 @@ List all the features implemented in this sprint.
 
 # 5. Ethics component video 
 
-[uploaded video](https://www.youtube.com/watch?v=cdnBozF6P4g&ab_channel=JuanPabloHidalgoGarcia)
+[Ethics component video](https://www.youtube.com/watch?v=cdnBozF6P4g&ab_channel=JuanPabloHidalgoGarcia)
