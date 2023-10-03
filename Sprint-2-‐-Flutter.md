@@ -13,6 +13,13 @@ You should provide a complete architecture design that shows us the Architecture
 
 # 4. Implemented features (IF)
 List all the features implemented in this sprint.
+a. 1 functionality that uses at least one sensor in the phone: Map
+b. 1 functionality that answers type 2 questions: BQs
+c. 1 functionality that is context aware: Maps
+d. 1 functionality that is considered smart features: Pedometer
+e. 1 functionality that allows users authentication: Login
+f. 1 functionality that uses external services. (One functionality different form
+authentication should be connected to the backend): 
 
 # 5. Ethics component video 
 
