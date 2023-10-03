@@ -12,18 +12,20 @@ Describe and deliver a diagram of your design of your analytics stack/pipeline
 You should provide a complete architecture design that shows us the Architecture design, architecture, and design patterns and tactics that you are going to use. To show these architecture design Choices use as many diagrams as needed. Remember that all the artifacts should have a rationale that helps the reader understand the diagram. A diagram without rationale will not be valid.
 
 # 4. Implemented features (IF)
+
 List all the features implemented in this sprint.
-a. 1 functionality that uses at least one sensor in the phone: Map
 
-b. 1 functionality that answers type 2 questions: BQs
+### a. 1 functionality that uses at least one sensor in the phone: Map
 
-c. 1 functionality that is context aware: Maps
+### b. 1 functionality that answers type 2 questions: BQs
 
-d. 1 functionality that is considered smart features: Pedometer
+### c. 1 functionality that is context aware: Maps
 
-e. 1 functionality that allows users authentication: Login
+### d. 1 functionality that is considered smart features: Pedometer
 
-f. 1 functionality that uses external services. (One functionality different formauthentication should be connected to the backend): 
+### e. 1 functionality that allows users authentication: Login
+
+###f. 1 functionality that uses external services. (One functionality different formauthentication should be connected to the backend): 
 
 # 5. Ethics component video 
 
