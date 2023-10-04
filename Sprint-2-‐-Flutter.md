@@ -90,6 +90,8 @@ Insights derived from data analysis and visualization are used to make informed 
 
 Now with the feedback and the decisions taken, we can improve the app's features and try to make the interface as user friendly and efficient as possible. Then we repeat the same process and gather the needed data again.
 
+Well-implemented analytics stack/pipeline is crucial for us to make data-driven decisions, optimize operations, and improve features. It transforms raw data into valuable insights, providing a clear and comprehensive view of an organization's performance and its customers' behaviors and preferences.
+
 # 3. Architectal design (AD)
 The development team opted for an event-based architecture style while creating the application due to its inherent suitability for handling user interactions and touch events, which serve as triggers to initiate various actions and functionalities within the application. This approach is widely recognized for its ability to provide responsive and interactive user experiences.
 
