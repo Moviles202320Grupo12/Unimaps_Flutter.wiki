@@ -85,6 +85,11 @@ You should provide a complete architecture design that shows us the Architecture
 
 ### a. 1 functionality that uses at least one sensor in the phone: Map
 
+To implement the map functionality in the app, we utilized **Google's Maps API.** The code snippet below demonstrates how the map is integrated into the Flutter application:
+
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/72769799/4a79f367-dae7-4892-8084-85e6bec028d0)
+
+or you can see the code in the next link 
 ### b. 1 functionality that answers type 2 questions: BQs
 
 ### c. 1 functionality that is context aware: Maps
