@@ -77,10 +77,63 @@ Design B :
 Describe and deliver a diagram of your design of your analytics stack/pipeline
 
 # 3. Architectal design (AD)
+The development team opted for an event-based architecture style while creating the application due to its inherent suitability for handling user interactions and touch events, which serve as triggers to initiate various actions and functionalities within the application. This approach is widely recognized for its ability to provide responsive and interactive user experiences.
+
+In an event-based architecture, the central idea revolves around events, which can be user actions like button clicks, screen touches, or system-generated events like notifications or data updates. These events are at the core of how the application operates. Whenever a user interacts with the app, such as tapping on a button, swiping a screen, or performing any other touch-based action, it generates an event.
+
+These events are then captured, processed, and dispatched to appropriate event handlers or listeners within the application. Each event handler is responsible for executing specific actions or functions in response to the event. This design allows for a highly modular and responsive structure, as events are decoupled from the main application logic, enabling developers to add or modify features without disrupting the entire system.
+
+Moreover, the architecture model chosen for this application is the Model-View-Controller (MVC) pattern. The MVC pattern is a well-established design paradigm that promotes a clear separation of concerns within the application's codebase.
+
+In the context of MVC:
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/b9f6f00f-a08d-4fa5-a871-c80b8f48c68d)
+
+
+1. **Model**: Represents the application's data and logic. It manages data retrieval, storage, and manipulation. In the event-based architecture, the model might handle data updates triggered by user interactions or external events.
+
+2. **View**: Represents the user interface (UI) and the presentation layer. It is responsible for rendering the data to the user and displaying the app's interface. In an event-driven application, the view updates based on changes in the model's data and user-triggered events.
+
+3. **Controller**: Acts as an intermediary between the model and the view. It handles user input and translates it into commands for the model or view. In an event-based architecture, controllers often manage event listeners, capturing user actions and invoking the appropriate methods in the model or updating the view accordingly.
+
+By adhering to the MVC architecture, the application ensures that each component has its distinct role and responsibility, which enhances code maintainability and scalability. In this context, events serve as the bridge between the user's interactions and the application's core components, allowing for a seamless and organized flow of data and actions within the app. This combination of event-based architecture and MVC model promotes a robust, responsive, and modular structure, making the application both user-friendly and developer-friendly.
+
 You should provide a complete architecture design that shows us the Architecture design, architecture, and design patterns and tactics that you are going to use. To show these architecture design Choices use as many diagrams as needed. Remember that all the artifacts should have a rationale that helps the reader understand the diagram. A diagram without rationale will not be valid.
 
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/37b9b08d-5346-4d88-96ae-c30d56eb2ecb)
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/acc201a9-9a76-45b9-aae6-bd54c1069baf)
+### Design Patterns
+#### ABSTRACT FACTORY:
+We have implemented the Abstract Factory design pattern in my application to streamline and simplify the creation of the most commonly used widgets. The Abstract Factory pattern is a creational design pattern that provides an interface for creating related families of objects without specifying their concrete classes. This allows for a more flexible and modular approach to widget creation in the app.
+
+In the context of my application, the Abstract Factory pattern serves as a high-level interface for creating various types of widgets, such as buttons, text fields, labels, and other UI elements. By using this pattern, I can ensure that all widgets created by the factory are consistent and adhere to a unified design and behavior.
+
+The Abstract Factory pattern is particularly beneficial when there are multiple families of related widgets or when the application needs to support different themes or styles. Instead of hardcoding widget creation logic throughout the application, I can rely on the Abstract Factory to provide the appropriate widgets based on the selected theme or other configuration settings.
+
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/05c78ca6-34a0-4cee-94c5-f073ae7496f1)
+
+
+Furthermore, this design pattern enhances the maintainability and scalability of the application. If I need to introduce new types of widgets or make changes to the existing ones, I can do so by extending or modifying the concrete factories without affecting the rest of the application code. This promotes code reusability and separation of concerns
+
+
+
+#### COMPOSITE PATTERN
+
+In addition to employing the Abstract Factory design pattern for widget creation, we have also integrated the Composite design pattern into our Flutter application's architecture. The Composite pattern enables us to construct complex widgets by composing them from simpler ones, creating a tree-like structure that aligns with the principles of the Composite pattern.
+
+In this context, the Flutter widgets are considered composite objects that can be composed of other types of objects known as "child" widgets. This hierarchical composition allows us to build intricate and nested user interfaces efficiently. The structure of a Flutter widget tree closely follows the tree structure proposed by the Composite pattern.
+
+Here's how the Composite pattern enhances our Flutter application's design:
+
+1. **Hierarchical Structure**: The Composite pattern encourages the creation of a hierarchical structure where widgets can be composed of child widgets. This reflects the natural hierarchy present in user interfaces, where complex UI elements consist of simpler components.
+
+2. **Uniform Interface**: Both individual widgets and composite widgets (those composed of child widgets) adhere to a uniform interface. This ensures that whether we are working with a leaf widget or a composite widget, the code for interacting with them remains consistent.
+
+3. **Flexibility and Reusability**: By treating widgets as composites, we can reuse and nest widgets more easily. This promotes code reusability and simplifies the process of building complex user interfaces from smaller, reusable components.
+
+4. **Traversal and Manipulation**: The Composite pattern allows us to traverse and manipulate the entire widget tree effortlessly. This is particularly valuable when implementing operations like rendering, layout, or handling user interactions at different levels of the widget hierarchy.
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/86920026-7242-4d54-a239-bcc0c8dd5cd4)
+
+By combining the Abstract Factory pattern for widget creation with the Composite pattern for structuring our Flutter widget tree, we achieve a powerful and flexible architecture. This approach not only simplifies the creation and management of widgets but also ensures that our application can efficiently handle the intricacies of user interface design while maintaining a clear and organized codebase.
 
 
 # 4. Implemented features (IF)
@@ -101,6 +154,8 @@ The next video shows how the feature is used in our app [Video Map Feauture](htt
 
 
 ### b. 1 functionality that answers type 2 questions: BQs
+
+The dashboards presented are the feature that allow us to say that the type 2 questions are already answered
 
 ### c. 1 functionality that is context aware: Maps
 
