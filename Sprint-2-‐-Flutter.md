@@ -16,7 +16,8 @@ To answer the question **_"1. How long does it take for the user to specify the 
 
 * Time Variability: Some users show high variability in search times (e.g., User 2 has times ranging from 3649 ms to 9988 ms), which could indicate an inconsistent user experience.
 
-#### 
+#### Conclusions 
+
 * User Experience Optimization: Given the significant variation in search times, it might be beneficial to investigate why some users experience longer search times and look for ways to optimize this.
 
 * Content Focusing: The most frequently searched locations could be made more prominent within the app to facilitate quick access to them.
