@@ -74,7 +74,19 @@ Design B :
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/72769799/cf944b68-ba0b-4eb1-9aef-c3f9855fc5fd)
 
 # 2. Analytics pipeline (AP)
-Describe and deliver a diagram of your design of your analytics stack/pipeline
+
+For the analytics stack/pipeline, various decisions were made, and by following different steps, we could gather data for solving the different bussiness questions that we implemented in the application. Here is the diagram of how this works:
+![driagram1](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/69768847/82c7c944-7702-4406-8a50-a2ae5873dd9a)
+
+The process starts with gathering raw data from various sources. For our application we had sensor data, and timer data for how the users interacted with the app. Data was collected in real-time for the different BQ's, and by collecting all these data we could carry on with the process.
+
+Once collected, raw data needs to be structured before it can be analyzed effectively. So by grouping all the data we could analyze it in a exceptional way.
+
+Now with all the structured data, we can analyze it, and make different assumptions of how is the user interacting with our application.
+
+The insights derived from data analysis are visualized using charts, graphs, dashboards, and other visual representations Visualization is crucial for communicating complex data findings. 
+
+Insights derived from data analysis and visualization are used to make informed decisions, optimize processes, improve products, enhance user experience, and guide business strategies. This feedback loop ensures that organizations continually adapt and improve based on data-driven insights. It is crucial for the further development of our mobile application, for use the data as a tool for improvement of features, and by this improving user experience.
 
 # 3. Architectal design (AD)
 The development team opted for an event-based architecture style while creating the application due to its inherent suitability for handling user interactions and touch events, which serve as triggers to initiate various actions and functionalities within the application. This approach is widely recognized for its ability to provide responsive and interactive user experiences.
