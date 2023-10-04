@@ -43,6 +43,8 @@ To evaluate the user preferences between the "Walking Points" and "Map" features
 
 ![Screenshot from 2023-10-03 19-28-16](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/72769799/83716628-6da7-4edf-9b79-27e7369fddff)
 
+**_Note: The implementation of "View 2" will not be included in this sprint due to data inconsistencies that have been identified. Our team is actively working on resolving these issues and improving the feature. We are committed to delivering a refined version of "View 2" in a future sprint. Thank you for your understanding as we strive for quality and accuracy in our product._**
+
 
 ### 3. How much time does it take to register in the app?
 ### 4. How much time does it take to publish something?
