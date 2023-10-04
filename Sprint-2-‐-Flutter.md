@@ -45,10 +45,16 @@ To evaluate the user preferences between the "Walking Points" and "Map" features
 
 **_Note: The implementation of "View 2" will not be included in this sprint due to data inconsistencies that have been identified. Our team is actively working on resolving these issues and improving the feature. We are committed to delivering a refined version of "View 2" in a future sprint. Thank you for your understanding as we strive for quality and accuracy in our product._**
 
-
 ### 3. How much time does it take to register in the app?
 
-To answer the question _**"3. How much time does it take to register in the app?"**_, a time-tracking study was conducted with 10 participants. Five users were instructed to register manually by filling out a form, while the other five used **Google Sign-In**. The time taken for each registration process was recorded in milliseconds. The updated results indicate that registering via Google Sign-In is faster, with times ranging from 1 to 4 seconds, compared to manual registration, which took between 2 to 6 seconds.
+To answer the question _**"3. How much time does it take to register in the app?"**_, a time-tracking study was conducted with 10 participants. Five users were instructed to register manually by filling out a form, while the other five used **Google Sign-In**. The time taken for each registration process was recorded in milliseconds. The updated results indicate that registering via Google Sign-In is faster, with times ranging from 2 to 4 seconds, compared to manual registration, which took between 2 to 6 seconds. 
+
+The average time to register app for both methods are :
+
+
+
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/72769799/0b93e186-9197-429d-aceb-3aaa5c4c0696)
+
 
 ### 4. How much time does it take to publish something?
 
