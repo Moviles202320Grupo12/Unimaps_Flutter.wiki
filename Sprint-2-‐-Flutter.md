@@ -170,6 +170,7 @@ The next video shows how the feature is used in our app [Video Map Feauture](htt
 Through a method we implemented on different views we were able to generates statistics that we added to the dashboards presented. This information was the feature we used to answer the type 2 business questions we had identified, this will help us improve the user experience of the application in future releases.
 
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/72769799/cf5a1958-f577-48ad-b831-fc9d389e9996)
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/72769799/73656763-a13b-473c-8059-5ccac6a2b26d)
 
 ### c. 1 functionality that is context aware: Maps
 
