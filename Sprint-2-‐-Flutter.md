@@ -109,6 +109,8 @@ Additionally, Google's Maps API has the capability to download map data for offl
 
 To implement a functionality that is consider a smart feature we implement a Pedometer into our app. The code snippet below demonstrates how the pedometer is integrated into the Flutter application:
 
+![Screenshot from 2023-10-03 19-28-16](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/72769799/83716628-6da7-4edf-9b79-27e7369fddff)
+
 ### e. 1 functionality that allows users authentication: Login
 
 To implement a functionality that allows the user to authenticate, we implement sign in form and a sign up form. The code snippet below demonstrates how this functionalities are integrated into the Flutter application:
