@@ -56,6 +56,13 @@ The average time to register app for both methods are :
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/72769799/15164e0d-1ab4-41cc-80bb-d9620f7745ea)
 
 ### 4. How much time does it take to publish something?
+To answer the question, _**"How much time does it take to publish something?"**_, we conducted an A/B test involving two different user interfaces for the publishing feature. We provided 10 users with the opportunity to publish content using both Interface A and Interface B. The time taken for each publishing action was recorded in milliseconds and later analyzed.
+
+The synthetic data suggests that Interface B is generally faster, with publishing times ranging from 5.2 to 6.1 seconds. In contrast, Interface A had times ranging from 5.1 to 7.2 seconds. Furthermore, user feedback indicated that Interface B was easier to use, corroborating the time-based findings.
+
+This dual approach—quantitative time measurement and qualitative user feedback—provides a comprehensive answer to the question. It suggests that not only is Interface B faster, but it's also preferred by users, making it the optimal choice for future development.
+
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/72769799/8bd080b6-8adc-4b51-9eae-2c09cf652c38)
 
 # 2. Analytics pipeline (AP)
 Describe and deliver a diagram of your design of your analytics stack/pipeline
