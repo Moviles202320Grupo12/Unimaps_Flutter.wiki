@@ -5,6 +5,27 @@
 
 To answer the question **_"1. How long does it take for the user to specify the destination spot?"_**, the command `flutter build apk --release` was executed to create a release version of the APK. This APK was then distributed to 10 users, who were instructed to search for their three most frequently visited locations using the app's search feature. The time taken for each search was recorded and saved in the internal memory of each user's mobile device. Subsequently, these CSV files were manually retrieved from the devices, aggregated, and analyzed to produce the following graph. This approach provided both qualitative and quantitative insights into user behavior concerning search times for different locations.
 
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/72769799/cf5a1958-f577-48ad-b831-fc9d389e9996)
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/72769799/dbef0cc4-3cba-4ce7-acbb-5b59651a1865)
+
+#### **Statistical Analysis**
+
+* Time Range: The search times vary significantly, ranging from a low of 2227 ms to a high of 9988 ms.
+
+* Popular Locations: The location "SD" appears to be the most frequently searched, followed by "TX" and "ML." This could indicate that these locations are of particular interest to users.
+
+* Time Variability: Some users show high variability in search times (e.g., User 2 has times ranging from 3649 ms to 9988 ms), which could indicate an inconsistent user experience.
+
+#### 
+* User Experience Optimization: Given the significant variation in search times, it might be beneficial to investigate why some users experience longer search times and look for ways to optimize this.
+
+* Content Focusing: The most frequently searched locations could be made more prominent within the app to facilitate quick access to them.
+
+* Interface Consistency: The variability in search times suggests that the user experience might be inconsistent. This could warrant a review of the interface design or the underlying search algorithms.
+
+* Need for More Data: While this analysis provides some initial insights, a larger dataset would be needed for more robust conclusions.
+
+
 ### 2. What are the favorite features of the users?
 ### 3. How much time does it take to register in the app?
 ### 4. How much time does it take to publish something?
