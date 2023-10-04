@@ -89,7 +89,10 @@ To implement the map functionality in the app, we utilized **Google's Maps API.*
 
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/72769799/4a79f367-dae7-4892-8084-85e6bec028d0)
 
-or you can see the code in the next link 
+or you can see the code in the next link [Map code](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/blob/main/stuzonefinal/lib/src/features/core/screens/map.dart)
+
+This map feature leverages the phone's GPS sensor, which the user must activate manually. The GPS sensor provides real-time location data, allowing the map to center around the user's current position. This enhances the user experience by offering a personalized, location-based service.
+
 ### b. 1 functionality that answers type 2 questions: BQs
 
 ### c. 1 functionality that is context aware: Maps
