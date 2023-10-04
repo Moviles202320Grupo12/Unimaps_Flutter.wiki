@@ -28,6 +28,12 @@ To answer the question **_"1. How long does it take for the user to specify the 
 
 
 ### 2. What are the favorite features of the users?
+
+To answer the question _**"2. What are the favorite features of the users?"**_, a two-step approach was employed. The first key moment involved directly asking the ** 10 users** about their most preferred feature after they had used the app for a few minutes. This provided initial qualitative data on user preferences. The second key moment was the implementation of an **A/B test** focused on the front-end design of the two most preferred features identified from the initial survey. Users were then re-surveyed to ascertain if their preferences remained consistent or had changed after the design modifications. This combination of direct user feedback and A/B testing offered a comprehensive understanding of user preferences regarding their favorite features.
+
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/72769799/05f1c4f3-8d61-4021-ac9e-f2348d812109)
+
+
 ### 3. How much time does it take to register in the app?
 ### 4. How much time does it take to publish something?
 
