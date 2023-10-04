@@ -47,6 +47,9 @@ To evaluate the user preferences between the "Walking Points" and "Map" features
 
 
 ### 3. How much time does it take to register in the app?
+
+To answer the question _**"3. How much time does it take to register in the app?"**_, a time-tracking study was conducted with 10 participants. Five users were instructed to register manually by filling out a form, while the other five used **Google Sign-In**. The time taken for each registration process was recorded in milliseconds. The updated results indicate that registering via Google Sign-In is faster, with times ranging from 1 to 4 seconds, compared to manual registration, which took between 2 to 6 seconds.
+
 ### 4. How much time does it take to publish something?
 
 # 2. Analytics pipeline (AP)
