@@ -155,7 +155,7 @@ The next video shows how the feature is used in our app [Video Map Feauture](htt
 
 ### b. 1 functionality that answers type 2 questions: BQs
 
-The dashboards presented are the feature that allow us to say that the type 2 questions are already answered
+The dashboards presented are the feature that allows us to say that the type 2 questions are already answered.
 
 ### c. 1 functionality that is context aware: Maps
 
