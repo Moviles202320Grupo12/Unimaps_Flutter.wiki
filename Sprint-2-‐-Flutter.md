@@ -93,6 +93,9 @@ or you can see the code in the next link [Map code](https://github.com/Moviles20
 
 This map feature leverages the phone's GPS sensor, which the user must activate manually. The GPS sensor provides real-time location data, allowing the map to center around the user's current position. This enhances the user experience by offering a personalized, location-based service.
 
+The next video shows how the feature is used in our app [Video Map Feauture](https://youtu.be/8fMoAzUAFWs)
+
+
 ### b. 1 functionality that answers type 2 questions: BQs
 
 ### c. 1 functionality that is context aware: Maps
