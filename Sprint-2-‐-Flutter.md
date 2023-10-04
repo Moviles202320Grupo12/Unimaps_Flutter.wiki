@@ -198,4 +198,7 @@ You can see the ethics component in this video : [Ethics component video](https:
 
 # 6 Individual Process Competences
 
-We use the [Milestones](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/milestones) to create, delete and update the different issues. Also this is the diagram of our contributions in the repository.
+We use the [Milestones](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/milestones) to create, delete and update the different issues. Also this is the tree diagram for our repository
+
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/72769799/82a7472e-8750-4df0-9b35-faa63e123567)
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/72769799/9311c46a-1a41-43ec-aacb-9e01fa6192da)
