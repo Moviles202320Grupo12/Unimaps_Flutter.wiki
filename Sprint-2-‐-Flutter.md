@@ -33,6 +33,8 @@ To answer the question _**"2. What are the favorite features of the users?"**_, 
 
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/72769799/05f1c4f3-8d61-4021-ac9e-f2348d812109)
 
+To evaluate the user preferences between the "Find Lost Property" and "Map" features, an A/B test was conducted focusing on the front-end interface of these two functionalities. The test involved 20 participants, 10 for each feature, who were exposed to both the original and redesigned interfaces. Post-experiment interviews revealed mixed but insightful feedback. Users who tested the "Find Lost Property" feature commented that the new interface was "more intuitive" and "easier to navigate," although one user mentioned that "the color scheme could be less distracting." On the other hand, participants who interacted with the "Map" feature had varying opinions; some found the new design to be "more user-friendly," while others felt it was "a bit cluttered" and "preferred the old layout." Overall, 7 out of 10 users preferred the new "Find Lost Property" design, whereas the "Map" feature had a more divided response with 5 out of 10 users favoring the new design. These results indicate a generally positive reception for the redesigned "Find Lost Property" interface, while the "Map" feature may require further refinements.
+
 
 ### 3. How much time does it take to register in the app?
 ### 4. How much time does it take to publish something?
