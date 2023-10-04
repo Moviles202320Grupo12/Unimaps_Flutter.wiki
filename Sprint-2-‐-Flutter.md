@@ -51,10 +51,9 @@ To answer the question _**"3. How much time does it take to register in the app?
 
 The average time to register app for both methods are :
 
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/72769799/907e2226-8545-4e36-82a9-640c38208478)
 
-
-![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/72769799/0b93e186-9197-429d-aceb-3aaa5c4c0696)
-
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/72769799/15164e0d-1ab4-41cc-80bb-d9620f7745ea)
 
 ### 4. How much time does it take to publish something?
 
