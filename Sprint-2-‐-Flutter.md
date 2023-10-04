@@ -79,6 +79,10 @@ Describe and deliver a diagram of your design of your analytics stack/pipeline
 # 3. Architectal design (AD)
 You should provide a complete architecture design that shows us the Architecture design, architecture, and design patterns and tactics that you are going to use. To show these architecture design Choices use as many diagrams as needed. Remember that all the artifacts should have a rationale that helps the reader understand the diagram. A diagram without rationale will not be valid.
 
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/37b9b08d-5346-4d88-96ae-c30d56eb2ecb)
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/acc201a9-9a76-45b9-aae6-bd54c1069baf)
+
+
 # 4. Implemented features (IF)
 
 ## List all the features implemented in this sprint.
