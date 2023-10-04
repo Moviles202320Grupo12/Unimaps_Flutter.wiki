@@ -119,6 +119,7 @@ To implement a functionality that is uses external services, we implement a thre
 ![Screenshot 2023-10-03 211741](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/60227151/1ae6b05e-091c-4bea-ab5e-aab1891d9be9)
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/60227151/e1df7508-9b97-400d-9ec7-6f19ac89e5e9)
 
+With these functionalities the user can log in to our app not only signing up into our database but also with his Facebook or Google account. Also, he can interact with the map that we display in the app and use to navigate around the campus.
 
 # 5. Ethics component video 
 
