@@ -111,6 +111,13 @@ To implement a functionality that is consider a smart feature we implement a Ped
 
 ### e. 1 functionality that allows users authentication: Login
 
+To implement a functionality that allows the user to authenticate, we implement sign in form and a sign up form. The code snippet below demonstrates how this functionalities are integrated into the Flutter application:
+
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/60227151/cd56d123-66bd-4f40-805e-893c434ad68c)
+
+With this feature we assure that the user can authenticate to our app, allowing him to have his own profile. We make these possible using a database that is deployed on Firebase and saves all the users and passwords that register in our app.
+
+
 ### f. 1 functionality that uses external services. (One functionality different from authentication should be connected to the backend): 
 
 To implement a functionality that is uses external services, we implement a three of these. The Google Maps Api, Google Sign In Authentication and the Facebook Sign In Authentication. The code snippet below demonstrates how this functionalities are integrated into the Flutter application:
