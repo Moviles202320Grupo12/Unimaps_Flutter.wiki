@@ -31,9 +31,17 @@ To answer the question **_"1. How long does it take for the user to specify the 
 
 To answer the question _**"2. What are the favorite features of the users?"**_, a two-step approach was employed. The first key moment involved directly asking the ** 10 users** about their most preferred feature after they had used the app for a few minutes. This provided initial qualitative data on user preferences. The second key moment was the implementation of an **A/B test** focused on the front-end design of the two most preferred features identified from the initial survey. Users were then re-surveyed to ascertain if their preferences remained consistent or had changed after the design modifications. This combination of direct user feedback and A/B testing offered a comprehensive understanding of user preferences regarding their favorite features.
 
-![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/72769799/05f1c4f3-8d61-4021-ac9e-f2348d812109)
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/72769799/73656763-a13b-473c-8059-5ccac6a2b26d)
 
-To evaluate the user preferences between the "Find Lost Property" and "Map" features, an A/B test was conducted focusing on the front-end interface of these two functionalities. The test involved 20 participants, 10 for each feature, who were exposed to both the original and redesigned interfaces. Post-experiment interviews revealed mixed but insightful feedback. Users who tested the "Find Lost Property" feature commented that the new interface was "more intuitive" and "easier to navigate," although one user mentioned that "the color scheme could be less distracting." On the other hand, participants who interacted with the "Map" feature had varying opinions; some found the new design to be "more user-friendly," while others felt it was "a bit cluttered" and "preferred the old layout." Overall, 7 out of 10 users preferred the new "Find Lost Property" design, whereas the "Map" feature had a more divided response with 5 out of 10 users favoring the new design. These results indicate a generally positive reception for the redesigned "Find Lost Property" interface, while the "Map" feature may require further refinements.
+To evaluate the user preferences between the "Walking Points" and "Map" features, an A/B test was conducted focusing on the front-end interface of these two functionalities. The test involved 20 participants, 10 for each feature, who were exposed to both the original and redesigned interfaces. Post-experiment interviews revealed mixed but insightful feedback. Users who tested the "Find Lost Property" feature commented that the new interface was "more intuitive" and "easier to navigate," although one user mentioned that "the color scheme could be less distracting." On the other hand, participants who interacted with the "Map" feature had varying opinions; some found the new design to be "more user-friendly," while others felt it was "a bit cluttered" and "preferred the old layout." Overall, 7 out of 10 users preferred the new "Find Lost Property" design, whereas the "Map" feature had a more divided response with 5 out of 10 users favoring the new design. These results indicate a generally positive reception for the redesigned "Find Lost Property" interface, while the "Map" feature may require further refinements.
+
+**Old design Walking Points**
+
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/72769799/a6fc88c9-f74f-4e5a-bc89-888c6626a401)
+
+**New design Walking Points**
+
+![Screenshot from 2023-10-03 19-28-16](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/72769799/83716628-6da7-4edf-9b79-27e7369fddff)
 
 
 ### 3. How much time does it take to register in the app?
