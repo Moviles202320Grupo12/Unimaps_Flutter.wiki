@@ -107,9 +107,12 @@ Additionally, Google's Maps API has the capability to download map data for offl
 
 ### d. 1 functionality that is considered smart features: Pedometer
 
-To implement a functionality that is consider a smart feature we implement a Pedometer into our app. The code snippet below demonstrates how the pedometer is integrated into the Flutter application:
+To implement a functionality that is consider a smart feature we implement a Pedometer into our app. The view below demonstrates how the pedometer is integrated into the Flutter application:
 
-![Screenshot from 2023-10-03 19-28-16](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/72769799/83716628-6da7-4edf-9b79-27e7369fddff)
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/60227151/9c39160f-b0d4-47c9-82e8-dd7475e97bb1)
+
+Whit these we use the sensor located in the device to measure and track a person's physical activity, primarily counting the number of steps they take throughout the day. Witht that information we know how many steps these person make in the day an with a gamification system we can give the users disccounts and other rewards.
+
 
 ### e. 1 functionality that allows users authentication: Login
 
