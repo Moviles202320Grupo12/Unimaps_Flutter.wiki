@@ -100,6 +100,11 @@ The next video shows how the feature is used in our app [Video Map Feauture](htt
 
 ### c. 1 functionality that is context aware: Maps
 
+The map functionality in the application is context-aware, meaning it adapts and responds to the user's current environment or situation. This is achieved through a combination of the phone's GPS sensor and Google's Maps API. The GPS sensor provides real-time location data, allowing the map to automatically center around the user's current geographical position. This offers a personalized experience, as the map will display relevant nearby landmarks, roads, and other features based on where the user is located.
+
+Additionally, Google's Maps API has the capability to download map data for offline use. This means that even if the user loses internet connectivity, the map can still function using the cached data, making it context-aware of the user's connectivity status. This seamless integration of real-time location tracking and offline capabilities ensures that the map feature is highly responsive to the user's specific context, thereby enhancing usability and engagement.
+
+
 ### d. 1 functionality that is considered smart features: Pedometer
 
 ### e. 1 functionality that allows users authentication: Login
