@@ -107,9 +107,18 @@ Additionally, Google's Maps API has the capability to download map data for offl
 
 ### d. 1 functionality that is considered smart features: Pedometer
 
+To implement a functionality that is consider a smart feature we implement a Pedometer into our app. The code snippet below demonstrates how the pedometer is integrated into the Flutter application:
+
 ### e. 1 functionality that allows users authentication: Login
 
-### f. 1 functionality that uses external services. (One functionality different formauthentication should be connected to the backend): 
+### f. 1 functionality that uses external services. (One functionality different from authentication should be connected to the backend): 
+
+To implement a functionality that is uses external services, we implement a three of these. The Google Maps Api, Google Sign In Authentication and the Facebook Sign In Authentication. The code snippet below demonstrates how this functionalities are integrated into the Flutter application:
+
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/72769799/4a79f367-dae7-4892-8084-85e6bec028d0)
+![Screenshot 2023-10-03 211741](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/60227151/1ae6b05e-091c-4bea-ab5e-aab1891d9be9)
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/60227151/e1df7508-9b97-400d-9ec7-6f19ac89e5e9)
+
 
 # 5. Ethics component video 
 
