@@ -80,13 +80,15 @@ For the analytics stack/pipeline, various decisions were made, and by following 
 
 The process starts with gathering raw data from various sources. For our application we had sensor data, and timer data for how the users interacted with the app. Data was collected in real-time for the different BQ's, and by collecting all these data we could carry on with the process.
 
-Once collected, raw data needs to be structured before it can be analyzed effectively. So by grouping all the data we could analyze it in a exceptional way.
+Once collected, raw data needs to be structured before it can be transformed and analyzed effectively. So by grouping all the data we could analyze it in a exceptional way.
 
 Now with all the structured data, we can analyze it, and make different assumptions of how is the user interacting with our application.
 
 The insights derived from data analysis are visualized using charts, graphs, dashboards, and other visual representations Visualization is crucial for communicating complex data findings. 
 
 Insights derived from data analysis and visualization are used to make informed decisions, optimize processes, improve products, enhance user experience, and guide business strategies. This feedback loop ensures that organizations continually adapt and improve based on data-driven insights. It is crucial for the further development of our mobile application, for use the data as a tool for improvement of features, and by this improving user experience.
+
+Now with the feedback and the decisions taken, we can improve the app's features and try to make the interface as user friendly and efficient as possible. Then we repeat the same process and gather the needed data again.
 
 # 3. Architectal design (AD)
 The development team opted for an event-based architecture style while creating the application due to its inherent suitability for handling user interactions and touch events, which serve as triggers to initiate various actions and functionalities within the application. This approach is widely recognized for its ability to provide responsive and interactive user experiences.
