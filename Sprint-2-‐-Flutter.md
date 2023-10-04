@@ -198,4 +198,4 @@ You can see the ethics component in this video : [Ethics component video](https:
 
 # 6 Individual Process Competences
 
-We use the Milestones 
+We use the [Milestones](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/milestones) to create, delete and update the different issues. Also this is the diagram of our contributions in the repository.
