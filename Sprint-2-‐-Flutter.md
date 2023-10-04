@@ -139,4 +139,4 @@ With these functionalities the user can log in to our app not only signing up in
 
 # 5. Ethics component video 
 
-[Ethics component video](https://www.youtube.com/watch?v=cdnBozF6P4g&ab_channel=JuanPabloHidalgoGarcia)
+You can see the ethics component in this video : [Ethics component video](https://www.youtube.com/watch?v=cdnBozF6P4g&ab_channel=JuanPabloHidalgoGarcia)
