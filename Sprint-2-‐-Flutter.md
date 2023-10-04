@@ -66,6 +66,9 @@ This dual approach—quantitative time measurement and qualitative user feedback
 
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/72769799/8bd080b6-8adc-4b51-9eae-2c09cf652c38)
 
+Design A: 
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/72769799/b74183b5-d477-45b9-a274-cce4e65ddaee)
+
 # 2. Analytics pipeline (AP)
 Describe and deliver a diagram of your design of your analytics stack/pipeline
 
