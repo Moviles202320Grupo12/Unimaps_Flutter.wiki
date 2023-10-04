@@ -57,10 +57,11 @@ The average time to register app for both methods are :
 
 ### 4. How much time does it take to publish something?
 
-
-To answer the question, _**"How much time does it take to publish something?"**_, we conducted an A/B test involving two different user interfaces for the publishing feature. We provided 10 users with the opportunity to publish content using both Interface A and Interface B. The time taken for each publishing action was recorded in milliseconds and later analyzed.
+To answer the question, "How much time does it take to publish something?", we conducted an A/B test involving two different user interfaces for the publishing feature. We provided 10 users with the opportunity to publish content using both Interface A and Interface B. The time taken for each publishing action was recorded in milliseconds and later analyzed.
 
 The synthetic data suggests that Interface B is generally faster, with publishing times ranging from 5.2 to 6.1 seconds. In contrast, Interface A had times ranging from 5.1 to 7.2 seconds. Furthermore, user feedback indicated that Interface B was easier to use, corroborating the time-based findings.
+
+Additionally, performance was notably better in Interface B due to the larger image sizes. Unlike Interface A, where users often encountered errors that required them to re-upload objects, Interface B's design eliminated this issue, contributing to its faster times and higher user preference.
 
 This dual approach—quantitative time measurement and qualitative user feedback—provides a comprehensive answer to the question. It suggests that not only is Interface B faster, but it's also preferred by users, making it the optimal choice for future development.
 
@@ -68,6 +69,9 @@ This dual approach—quantitative time measurement and qualitative user feedback
 
 Design A: 
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/72769799/b74183b5-d477-45b9-a274-cce4e65ddaee)
+
+Design B :
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/72769799/cf944b68-ba0b-4eb1-9aef-c3f9855fc5fd)
 
 # 2. Analytics pipeline (AP)
 Describe and deliver a diagram of your design of your analytics stack/pipeline
