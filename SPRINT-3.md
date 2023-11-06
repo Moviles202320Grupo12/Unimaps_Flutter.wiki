@@ -45,7 +45,7 @@ But, how to show the information? We tought that showing a bar chart could be us
 First, we create the app with npm and get the credentials:
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/2209faee-8f86-4eef-bba1-f3267a83f159)
 Finally we display the information
-![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/34dbc168-8322-4080-8455-adcadfd0cb9b)
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/34dbc168-8322-4080-8455-adcadfd0cb9b)  
 And in the browsers it looks like this:
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/d9a0733c-c7b5-49ab-9d4b-7888e0c22937)
 
