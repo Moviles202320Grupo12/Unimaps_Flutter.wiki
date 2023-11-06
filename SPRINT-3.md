@@ -32,6 +32,19 @@ Finally we display the information
 And in the browsers it looks like this:
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/d9a0733c-c7b5-49ab-9d4b-7888e0c22937)
 
+## Eventual connectivity strategies 🌐
+
+
+### Map connectivity management: 
+The map navigation and visualization features are disabled when there is no internet connection. Nevertheless, to avoid any connectivity antipatterns the app informs the user of this situation indicating that it is not possible to navigate and visualize the map without an internet connection and as soon the connection returns the map will be displayed again.
+
+### Managing Photo Info 
+Several features such as Lost Property, Tutors and Events, has to load images directly from the cloud. That creates a eventual connectivity that needs to be handle. In order to achieve that, we implemented cache strategies to bring the photos to the app in the moment the app is opened. In case that the app erases that cache, the app showsa default image in order to avoid showing a weird error message, here you found the code:
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/45677c92-f6e6-441f-a49e-5167110a2f1e)  
+Also, here it is the view before and after losting connectivity and cache info:  
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/a7dd0f0d-c59a-4de8-8ba4-7c327a8e0770)
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/84c45ce1-7b57-417d-8811-2313e7179df9)
+
 
 ## Local storage strategies 🗄️
 ### DataBases
@@ -178,9 +191,7 @@ As a consequence, we use future builders to display this information in the diff
 ### Asynchronous functions:
 To manage the interaction with  other apps of the phone we create asynchronous functions that do not depend on the app processes to display. As an example, in the case of the events feature, the user can not make a new event, but he can suggest one by making an email. The mail manager app displays as a asynchronous function, because is not related with the rest of the app, as you can see:
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/16a5c49c-78c7-404f-9422-dfed279f906d)
-## Caching strategies  📂
-For this sprint, we implement the following strategy in order to take advantage of the phones's cache:  
-![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/f6ea347e-7bf2-493d-b218-88268974e025)
+
 
 ### e. Specify what is your caching strategy(ies).
 
@@ -188,17 +199,4 @@ For this sprint, we implement the following strategy in order to take advantage 
 As you see before, we create a method in which, using the traditional networks_cache libraries of flutter, we state that the images always will be fetched form internet. incase nothing in retrieved, the images will also be in cache. Finally, if cache is erased by other app or by the user, the app displays a default image located in local storage, as you can see:
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/91d7a624-82c6-42d4-b533-4333f10fe0da)
 
-
-## Eventual connectivity strategies 🌐
-
-
-### Map connectivity management: 
-The map navigation and visualization features are disabled when there is no internet connection. Nevertheless, to avoid any connectivity antipatterns the app informs the user of this situation indicating that it is not possible to navigate and visualize the map without an internet connection and as soon the connection returns the map will be displayed again.
-
-### Managing Photo Info 
-Several features such as Lost Property, Tutors and Events, has to load images directly from the cloud. That creates a eventual connectivity that needs to be handle. In order to achieve that, we implemented cache strategies to bring the photos to the app in the moment the app is opened. In case that the app erases that cache, the app showsa default image in order to avoid showing a weird error message, here you found the code:
-![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/45677c92-f6e6-441f-a49e-5167110a2f1e)  
-Also, here it is the view before and after losting connectivity and cache info:  
-![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/a7dd0f0d-c59a-4de8-8ba4-7c327a8e0770)
-![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/84c45ce1-7b57-417d-8811-2313e7179df9)
 
