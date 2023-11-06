@@ -1,4 +1,4 @@
-Sprint 3 - Kotlin team
+Sprint 3 - Flutter team
 
 ## List of Features 🌟
 
@@ -41,22 +41,14 @@ In consequence, the way to produce more value out of this question is by measuri
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/30a10f02-ce04-459d-9b4f-26131455cd78)
 And the counter adds one when the button to get the QR image is pressed, as you can see in the code:
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/dc883abd-952b-4e2a-9fc4-cc571b7635a1)
+But, how to show the information? We tought that showing a bar chart could be useful to understand the usage of the coupons, so we code a web app to display the info, the code of the app can be found in the repository, but is also show here:
+First, we create the app with npm and get the credentials:
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/2209faee-8f86-4eef-bba1-f3267a83f159)
+Finally we display the information
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/34dbc168-8322-4080-8455-adcadfd0cb9b)
+And in the browsers it looks like this:
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/d9a0733c-c7b5-49ab-9d4b-7888e0c22937)
 
-
-## Eventual connectivity strategies 🌐
-
-
-### Map connectivity management: 
-The map navigation and visualization features are disabled when there is no internet connection. Nevertheless, to avoid any connectivity antipatterns the app informs the user of this situation indicating that it is not possible to navigate and visualize the map without an internet connection and as soon the connection returns the map will be displayed again.
-
-> **Important note:** According to Google Maps Platform Service Specific Terms, is against Google policy to cache the whole Google maps and navigation. The only part of the Google Maps API the app can cache is certain geocoding results (and even then, only certain results, and only for a limited time). There is no way to cache the interactive maps on the app server. Source: [Google Maps Platform Service Specific Terms](https://cloud.google.com/maps-platform/terms/maps-service-terms/)
-
-**View of the map with internet connection:**
-
-<img width="364" alt="Captura de pantalla 2023-11-02 a la(s) 11 05 56 p  m" src="https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/2a509ddf-5ee9-4152-aad2-7565ca31a42f">
-
-
-**View of the map without internet connection:**
 
 ## Local storage strategies 🗄️
 
