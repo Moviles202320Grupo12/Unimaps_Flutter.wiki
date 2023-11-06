@@ -2,6 +2,66 @@ Sprint 3 - Flutter team
 
 ## List of Features 🌟
 
+Implemented features Sprint 2(IF)
+
+## List all the features implemented in this sprint.
+
+### a. 1 functionality that uses at least one sensor in the phone: Map
+
+To implement the map functionality in the app, we utilized **Google's Maps API.** The code snippet below demonstrates how the map is integrated into the Flutter application:
+
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/72769799/4a79f367-dae7-4892-8084-85e6bec028d0)
+
+or you can see the code in the next link [Map code](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/blob/main/stuzonefinal/lib/src/features/core/screens/map.dart)
+
+This map feature leverages the phone's GPS sensor, which the user must activate manually. The GPS sensor provides real-time location data, allowing the map to center around the user's current position. This enhances the user experience by offering a personalized, location-based service.
+
+The next video shows how the feature is used in our app [Video Map Feauture](https://youtu.be/8fMoAzUAFWs)
+
+
+### b. 1 functionality that answers type 2 questions: BQs
+
+Through a method we implemented on different views we were able to generates statistics that we added to the dashboards presented. This information was the feature we used to answer the type 2 business questions we had identified, this will help us improve the user experience of the application in future releases.
+
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/72769799/cf5a1958-f577-48ad-b831-fc9d389e9996)
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/72769799/73656763-a13b-473c-8059-5ccac6a2b26d)
+
+### c. 1 functionality that is context aware: Maps
+
+The map functionality in the application is context-aware, meaning it adapts and responds to the user's current environment or situation. This is achieved through a combination of the phone's GPS sensor and Google's Maps API. The GPS sensor provides real-time location data, allowing the map to automatically center around the user's current geographical position. This offers a personalized experience, as the map will display relevant nearby landmarks, roads, and other features based on where the user is located.
+
+Additionally, Google's Maps API has the capability to download map data for offline use. This means that even if the user loses internet connectivity, the map can still function using the cached data, making it context-aware of the user's connectivity status. This seamless integration of real-time location tracking and offline capabilities ensures that the map feature is highly responsive to the user's specific context, thereby enhancing usability and engagement.
+
+
+### d. 1 functionality that is considered smart features: Pedometer
+
+To implement a functionality that is consider a smart feature we implement a Pedometer into our app. The view below demonstrates how the pedometer is integrated into the Flutter application:
+
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/60227151/9c39160f-b0d4-47c9-82e8-dd7475e97bb1)
+
+Whit these we use the sensor located in the device to measure and track a person's physical activity, primarily counting the number of steps they take throughout the day. Witht that information we know how many steps these person make in the day an with a gamification system we can give the users disccounts and other rewards.
+
+
+### e. 1 functionality that allows users authentication: Login
+
+To implement a functionality that allows the user to authenticate, we implement sign in form and a sign up form. The code snippet below demonstrates how this functionalities are integrated into the Flutter application:
+
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/60227151/cd56d123-66bd-4f40-805e-893c434ad68c)
+
+With this feature we assure that the user can authenticate to our app, allowing him to have his own profile. We make these possible using a database that is deployed on Firebase and saves all the users and passwords that register in our app.
+
+
+### f. 1 functionality that uses external services. (One functionality different from authentication should be connected to the backend): 
+
+To implement a functionality that is uses external services, we implement a three of these. The Google Maps Api, Google Sign In Authentication and the Facebook Sign In Authentication. The code snippet below demonstrates how this functionalities are integrated into the Flutter application:
+
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/72769799/4a79f367-dae7-4892-8084-85e6bec028d0)
+![Screenshot 2023-10-03 211741](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/60227151/1ae6b05e-091c-4bea-ab5e-aab1891d9be9)
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/60227151/e1df7508-9b97-400d-9ec7-6f19ac89e5e9)
+
+With these functionalities the user can log in to our app not only signing up into our database but also with his Facebook or Google account. Also, he can interact with the map that we display in the app and use to navigate around the campus.
+
+
 ## Eventual connectivity strategies 🌐
 
 
