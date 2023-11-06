@@ -2,9 +2,8 @@ Sprint 3 - Flutter team
 
 ## List of Features 🌟
 
-Implemented features Sprint 2(IF)
 
-## List all the features implemented in this sprint.
+## Sprint 2 Features
 
 ### a. 1 functionality that uses at least one sensor in the phone: Map
 
