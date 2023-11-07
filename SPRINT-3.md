@@ -32,12 +32,15 @@ Our traditional sign-in method employs a tried-and-true email and password combi
 In our pursuit to offer a more streamlined sign-in experience, we have integrated Google Authentication as our second method. This system leverages OAuth 2.0 protocol for authorization, allowing users to sign in with their Google accounts. This method provides enhanced security by enabling two-factor authentication if the user has it enabled for their Google account. The authentication flow begins with the user selecting the "Sign in with Google" option. They are then redirected to Google's sign-in page, where they enter their Google credentials. Upon successful authentication, Google sends a token back to our system, which is then used to access the user's profile information and facilitate a seamless sign-in experience. This process allows users to bypass remembering an additional password and reduces the risk of password fatigue.
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/72769799/98a0cc2d-83ea-4a4a-8a74-a843a72f0956)
 
+The next image show the user information in the database (firebase), we can see the info about normal users (email and password) and google users (people who login using Google accounts)
 
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/72769799/895582d8-d355-48e4-8655-d7649b6290e4)
 
-|According with the last information we created the next code to know what method is the most used in our app.
+According with the last information we created the next code to know what method is the most used in our app.
 
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/72769799/0ea4be93-65eb-45f2-bac7-899e5da9b369)
 
+The last code allows us know the most used method for our authentification, and the results are that the most used method is the normal way because the users don't have to login in the google platform.
 
 ### 4. How many coupons are claimed by users?
 In order to implement this BQ was necessary to fully implement the functionality of walking points. This feature counts the steps of the user with the app open and according to this score allows the user to claim coupons.
