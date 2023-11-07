@@ -19,6 +19,14 @@ In the app it looks as following:
 
 ### 2. What is the average app usage time?
 
+For tracking the time a user spends using the app we handled the application lifecycle, where we counted the seconds a user was using the app and also took into account other states like the app being paused or inactive to stop the timer and only track active time. 
+
+To implement this we initialized a timer and a count, that we used to add a second to the count and refresh the state via the init function. 
+To add the logic that detects application states and takes that into account when pausing or resuming the timer, we added the mixin WidgetBindingObserver, and added an instance of the observer in the init function, and removed an instance when disposing. 
+
+We also used the method didChangeAppLifecycleState from this mixin. Within this method we handled the logic for the 4 states the app can be in: resumed, paused, inactive and detached. 
+So if the app is active, which is determined by the didChangeAppLifecycleState, then one second is added to the count variable from the timer, it the app is in another state for example paused or inactive, the timer is frozen until the user continues interacting with the app and it resumes an active state. 
+Finally if the app is in a detached state it means the app is closed and the count variable is reset to start the count over again.
 
 ### 3. Which is the most used way to log in?
 
@@ -186,6 +194,14 @@ In the app it looks as following:
 
 ### 2. What is the average app usage time?
 
+For tracking the time a user spends using the app we handled the application lifecycle, where we counted the seconds a user was using the app and also took into account other states like the app being paused or inactive to stop the timer and only track active time. 
+
+To implement this we initialized a timer and a count, that we used to add a second to the count and refresh the state via the init function. 
+To add the logic that detects application states and takes that into account when pausing or resuming the timer, we added the mixin WidgetBindingObserver, and added an instance of the observer in the init function, and removed an instance when disposing. 
+
+We also used the method didChangeAppLifecycleState from this mixin. Within this method we handled the logic for the 4 states the app can be in: resumed, paused, inactive and detached. 
+So if the app is active, which is determined by the didChangeAppLifecycleState, then one second is added to the count variable from the timer, it the app is in another state for example paused or inactive, the timer is frozen until the user continues interacting with the app and it resumes an active state. 
+Finally if the app is in a detached state it means the app is closed and the count variable is reset to start the count over again.
 
 ### 3. Which is the most used way to log in?
 
