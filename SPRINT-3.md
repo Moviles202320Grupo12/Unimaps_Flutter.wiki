@@ -20,10 +20,19 @@ In the app it looks as following:
 ### 2. What is the average app usage time?
 
 
-
-
 ### 3. Which is the most used way to log in?
 
+We implemented two robust authentication methods designed to enhance security and provide convenient sign-in options for our users.
+
+#### 1. Standard Email and Password Authentication:
+Our traditional sign-in method employs a tried-and-true email and password combination. Users are prompted to create a unique password during their registration process, which must meet our complexity requirements to ensure strong security. This password is then hashed and stored securely within our database in **Firebase**. At each login attempt, the entered password is hashed using the same cryptographic hashing algorithm and compared against the stored hash. This method provides a fundamental level of security by ensuring that users' actual passwords are never stored or transmitted in plain text.
+
+#### 2. Google Authentication Integration:
+In our pursuit to offer a more streamlined sign-in experience, we have integrated Google Authentication as our second method. This system leverages OAuth 2.0 protocol for authorization, allowing users to sign in with their Google accounts. This method provides enhanced security by enabling two-factor authentication if the user has it enabled for their Google account. The authentication flow begins with the user selecting the "Sign in with Google" option. They are then redirected to Google's sign-in page, where they enter their Google credentials. Upon successful authentication, Google sends a token back to our system, which is then used to access the user's profile information and facilitate a seamless sign-in experience. This process allows users to bypass remembering an additional password and reduces the risk of password fatigue.
+
+According with the last information we created the next code to know what method is the most used in our app.
+
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/72769799/0ea4be93-65eb-45f2-bac7-899e5da9b369)
 
 
 ### 4. How many coupons are claimed by users?
