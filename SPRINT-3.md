@@ -5,6 +5,13 @@ Sprint 3 - Flutter team
 
 ### 1. What is the operating system of the devices on which the application is installed?
 
+In order to implement this bussiness question, we needed to add this to the code:
+
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/69768847/5b41825d-2887-4763-8168-e24ebd5ab797)
+
+The DeviceInfoPlugin() allows us to know different information about the device that the application is being used in, and also what is the operative system of the device. The plugin also provides a data method that returns platform-specific device information in a generic way, which can be used for crash-reporting purposes.
+
+However, the data provided by this data method is currently not serializable (i.e. it is not 100% JSON compatible) and shouldn't be treated as such.
 
 
 ### 2. What is the average app usage time?
