@@ -13,6 +13,9 @@ The DeviceInfoPlugin() allows us to know different information about the device 
 
 However, the data provided by this data method is currently not serializable (i.e. it is not 100% JSON compatible) and shouldn't be treated as such.
 
+In the app it looks as following:
+
+
 
 ### 2. What is the average app usage time?
 
