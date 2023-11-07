@@ -274,3 +274,6 @@ As you see before, we create a method in which, using the traditional networks_c
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/91d7a624-82c6-42d4-b533-4333f10fe0da)
 
 
+### Ethics component video:
+
+https://www.youtube.com/watch?v=XRHXQG9A_hw&ab_channel=MateoGutierrez
