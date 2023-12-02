@@ -20,7 +20,13 @@ finally use the profiling tool again to test the modified features.
 ### 3. What kind of events are the most selected by users?
 
 
-### 4. How much time does it take to login in the app?
+### 4. How many users return to the app within a week of their initial download?
+Of the current cohort of 20 users who downloaded (apk) the app, 6 users returned to the app a week after their initial download. This indicates a one-week retention rate of 30%.
+
+This was calculated using multiple choice questions for the 20 users, where we asked them if they were using the app over the days.
+
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/72769799/d5d95317-5d54-4513-9898-a03090201a3d)
+The line graph above visualizes the user retention over a week after initial download. As the graph indicates, there is a downward trend in the number of users returning to the app with each subsequent day. By day 7, the retention is at 6 users, equating to a 30% retention rate from the original 20 users. 
 
 ## 4. New Features
 
