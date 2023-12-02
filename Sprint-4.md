@@ -1,18 +1,15 @@
 ## Sprint 4 - Flutter team
 
-## [Max 10 points] Propose and justify the value proposition of your app basing on
+## 1. Propose and justify the value proposition of your app basing on
 your implemented features, implemented business questions, proposed revenue
 model, and collected data.
 
-## [Max 40 points] Design, implement and justify micro-optimization strategies within
+## 2. Design, implement and justify micro-optimization strategies within
 the app. For this you have to first evaluate the performance using the profiling tool
 before the micro-optimization implementation, then implement the optimization,
 finally use the profiling tool again to test the modified features.
 
-Sprint 3 - Flutter team
-
-
-## Business questions relevant to the sprint 💼 
+## 3. Business questions relevant to the sprint 💼 
 
 ### 1.  Is the time between searching for a route and it being available more than the goal time (10 seconds)?
 
@@ -24,3 +21,26 @@ Sprint 3 - Flutter team
 
 
 ### 4. How much time does it take to login in the app?
+
+## 4. New Features
+
+**The Academic Content Submission System (ACSS)** is a new feature, designed to facilitate the uploading and management of academic materials, such as documents, exams, and quizzes, throughout a student's university journey.
+
+#### **How It Works**
+
+Students and faculty can upload academic content directly to the remote database linked with the repository. The system supports the file format .pdf
+
+#### **Uploading Content**
+
+To upload content, follow these steps:
+
+    1. Access the ACSS: Navigate to the 'Academic Content' section of the **Repository Homework**
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/72769799/6e920fb5-8c29-4f88-a351-2600e54be144)
+
+
+    2.Upload File:
+        Click on the 'Upload files' button.
+        Drag and drop your files into the upload area or use the file explorer to select your documents.
+      
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/72769799/f99ee5fc-4af9-41d3-b09b-67f600a4685e)
+
