@@ -1,8 +1,15 @@
 ## Sprint 4 - Flutter team
+## 1. CORRECTIONS MADE SINCE LAST SPRINT
 
-## 1. Propose and justify the value proposition of your app basing on
+## 2. VALUE PROPOSITION
+Propose and justify the value proposition of your app basing on
 your implemented features, implemented business questions, proposed revenue
 model, and collected data.
+In order to answer this question, we need to first understand what did we understand for value proposition. With that in mind, we recall the definition made by the teachers in the course slides
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/84f8e5f7-b22a-44f8-a267-086eb4c2be33)
+That said, and thinking that we have different clients and users, we think that is important to do a differentiation between the value proposition for our users(UniAndes Students) and our clients (Advertised Companies). With that in mind, we made the following canvas to understand the value propsition for both sides and the reasons to support them.
+
+
 
 ## 2. Design, implement and justify micro-optimization strategies within
 the app. For this you have to first evaluate the performance using the profiling tool
