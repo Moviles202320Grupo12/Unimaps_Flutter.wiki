@@ -45,3 +45,5 @@ To upload content, follow these steps:
       
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/72769799/f99ee5fc-4af9-41d3-b09b-67f600a4685e)
 
+3. If you want to see a pdf, you must click the file and the app will show you the information.
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/72769799/2d9e1fe0-3116-44fa-b8d6-35d720d190a8)
