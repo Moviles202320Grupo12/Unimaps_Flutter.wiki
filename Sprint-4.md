@@ -33,14 +33,15 @@ Students and faculty can upload academic content directly to the remote database
 #### **Uploading Content**
 
 To upload content, follow these steps:
+1. Access the ACSS: Navigate to the 'Academic Content' section of the **Repository Homework**
 
-    1. Access the ACSS: Navigate to the 'Academic Content' section of the **Repository Homework**
+
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/72769799/6e920fb5-8c29-4f88-a351-2600e54be144)
 
 
-    2.Upload File:
-        Click on the 'Upload files' button.
-        Drag and drop your files into the upload area or use the file explorer to select your documents.
+2.Upload File:
+* Click on the 'Upload files' button.
+* Drag and drop your files into the upload area or use the file explorer to select your documents.
       
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/72769799/f99ee5fc-4af9-41d3-b09b-67f600a4685e)
 
