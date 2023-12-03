@@ -8,8 +8,10 @@ model, and collected data.
 In order to answer this question, we need to first understand what did we understand for value proposition. With that in mind, we recall the definition made by the teachers in the course slides
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/84f8e5f7-b22a-44f8-a267-086eb4c2be33)
 That said, and thinking that we have different clients and users, we think that is important to do a differentiation between the value proposition for our users(UniAndes Students) and our clients (Advertised Companies). With that in mind, we made the following canvas to understand the value propsition for both sides and the reasons to support them.
-![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/e6fd3f03-c59e-4183-a7ba-4c5b988cbbe3)
-![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/70d0d63a-d69b-40f6-a037-cfd529304aa3)
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/57de2b1a-2f08-4938-8426-121fbab04b33)
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/5c2c4e87-d668-467a-b328-eb2348333905)
+
+
 
 
 
