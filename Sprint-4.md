@@ -27,9 +27,12 @@ finally use the profiling tool again to test the modified features.
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/4bf93a74-151b-4361-82d2-5c2d18c68bef)
 ### 2.2 First Optimization: Flutter Lints Usage
 This optimizations is one of the recommended i the course slides. By including Flutter Lints, we guarantee that simple optimizations such as defining constant objects instead of dynamec objects are done during the coding stage. To use we add the library in the dependencies:
-![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/ece13910-0706-4f30-beee-cb879093b6b7)
-not optimized objects look like:
-![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/d1ee0285-f63d-48c7-af3c-9d73afc24be4)
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/ece13910-0706-4f30-beee-cb879093b6b7)  
+Not optimized objects looks like:
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/d1ee0285-f63d-48c7-af3c-9d73afc24be4)  
+After adding const values to all the objects needed, the optimizations in terms of memory usage is significant, with an improvement of 1,3MB. This can be appreciated in the following image:
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/22659df7-a797-42eb-abc6-dde2d4cf6c25)
+### 2.3 Second optimization: 
 
 
 ## 3. Business questions relevant to the sprint 💼 
