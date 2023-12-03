@@ -25,6 +25,7 @@ finally use the profiling tool again to test the modified features.
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/de04936f-b0dc-41e5-a453-cf09cbd62abd)
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/0a66b102-be8a-4362-817b-b2a822cbc42f)
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/af8a8ffd-9b4f-4a95-820d-2e861187882a)
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/4bf93a74-151b-4361-82d2-5c2d18c68bef)
 
 
 
