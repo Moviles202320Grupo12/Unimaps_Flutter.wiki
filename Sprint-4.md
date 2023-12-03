@@ -32,7 +32,17 @@ Not optimized objects looks like:
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/d1ee0285-f63d-48c7-af3c-9d73afc24be4)  
 After adding const values to all the objects needed, the optimizations in terms of memory usage is significant, with an improvement of 1,3MB. This can be appreciated in the following image:
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/22659df7-a797-42eb-abc6-dde2d4cf6c25)
-### 2.3 Second optimization: 
+### 2.3 Second optimization: Avoiding Overdrawing
+After been used for many tests, the code in the main menu corresponds to the last version that was useful for the other features, without taking into account possible overdrawing problems. These kind of problems were present there, as you can see in the image;
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/3cc5ffdd-b8e0-4487-869c-f7a7d58cbded)
+This image was taken using the GPU debug mode of the phone, in which, as stated in the slides of the course, the red color stated that the view has more than 4 overdrawn elements. but, why is this happening? in the code, we have the problem that many kind of objects are painted one over the other. Strating with an unnecessary GestureDetector, some containers, stack, columns and rows with no organization creates that problem, as can be seen in the snippet of code:
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/d18b761f-b455-4cb0-8920-8867f546c651)
+In consequence, the optimization implies that the app should only paint the necessary objects. After running some test, Using the Widget  SingleChildScrollView was enough to the buttons to be painted well in the screen. We also use a container to organize the buttons.
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/eaeaee33-a3ab-4682-ac5f-b23bf5c127ec)  
+After doing all of that, the main menu has a wonderful blue color in the GPU debugger that means only 1 object painted at the time:
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/13e83a9a-2919-4006-92fb-656794f1e8d8)
+
+ 
 
 
 ## 3. Business questions relevant to the sprint 💼 
