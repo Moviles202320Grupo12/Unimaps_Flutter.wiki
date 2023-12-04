@@ -271,6 +271,7 @@ This proactive communication strategy aimed not only to inform users about the c
 ### 4.6 New way to Login: Facebook
 For this sprint We also implemented login with phone. But we thought that also logging in with facebook would be a good idea. Facebook login provides users with a convenient way to access multiple services and apps without creating new usernames and passwords for each one. Once a user logs in through Facebook, they can easily access other apps that also support Facebook login without the need for additional credentials. It can also help with users with a senso of data security because if they have enabled 2FA on their Facebook accounts, they would automatically benefit from an additional layer of security when using Facebook login. For implementing this we needed to enable in Firebase the possibility to connect with facebook in the application:
 
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/69768847/61146c3d-4739-45be-9709-b11e45ec8402)
 
 Now, with that enabled, we created a developer account in meta for developers, so taht we could use the new feature properly in the app: 
 
@@ -285,6 +286,10 @@ Meta for developers could give us a lot of options for different functionalities
 #### 4.6.1 QA #1: Concurrency/ Multithreading: Async Functions Usage
 
 In the process of verifying the facebook account, the process of verification in the meta database could take long, so it can be made without taking into account the rest of the current processes of the app. All the things mentions concludes in the usage of ASYNC functions in the feature, with futures and such things in the code of the mobile app, as follows:
+
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/69768847/a3f51f41-6693-4f5b-a9a1-fbebdae6079a)
+
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/69768847/c8bf86d4-7a16-42f1-9229-23f22dbd27c3)
 
 
 ## 5. VIEWS
