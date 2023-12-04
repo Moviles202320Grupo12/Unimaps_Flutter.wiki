@@ -1,7 +1,5 @@
-## Sprint 4 - Flutter team
-## 1. CORRECTIONS MADE SINCE LAST SPRINT
 
-## 2. VALUE PROPOSITION
+## 1. VALUE PROPOSITION
 Propose and justify the value proposition of your app basing on
 your implemented features, implemented business questions, proposed revenue
 model, and collected data.
@@ -14,7 +12,8 @@ That said, and thinking that we have different clients and users, we think that 
 
 
 
-## 2. Design, implement and justify micro-optimization strategies within
+## 2.MICROOPTIMIZATIONS
+ Design, implement and justify micro-optimization strategies within
 the app. For this you have to first evaluate the performance using the profiling tool
 before the micro-optimization implementation, then implement the optimization,
 finally use the profiling tool again to test the modified features.
@@ -267,3 +266,37 @@ These techniques were designed to visually signal users about any connectivity i
 Beyond just alerting about connectivity problems, these signs provided information on potential solutions or actions users could take to improve their connection. This guidance might include checking network settings, switching to a more stable network, or trying again later when the connection is more reliable.
 This proactive communication strategy aimed not only to inform users about the current connection status but also to guide them on how to handle the situation to enhance their experience within the application.
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/f46ac763-55cf-4b11-b075-5a7c252e6aec)
+
+## 5. VIEWS
+### 5.1 RANKING FOR TUTORS
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/033e9f6d-940a-4291-9438-281e2307de1e)  
+This view shows the ranking of the tutors, it can be found in the tutors feature.
+### 5.2 RANKING FOR EVENTS:
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/28f19b4c-86eb-4f1b-bad2-11142be3c9dc)  
+This view shows the ranking of the tutors, it can be found in the events feature.
+### 5.3 NEW MAPS VIEW:
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/2ab13aa6-b307-4cae-9801-884f5a8e47ed)
+Given that now we dont have the search bar, we implement cards and waze, the UI change completely from the previous Sprints
+### 5.4 FOUND PROPERTY
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/462a2350-d571-4f01-9489-e1a4139c7bf8)  
+
+A space for people to publish their lost belongings, broking the system of only publishing the things other people found.
+### 5.5 & 5.6 WORKS REPOSITORY
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/430d6644-c875-4f7d-b5b3-587dc0c1ed09)
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/95b2422e-5b05-40d2-88eb-9579f15d2dae)
+  
+Two views let the users interact with the different sources of information available in the app  
+### 5.7 VERIFY NUMBER CREDENTIALS
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/bf6fe2a0-3b14-4e6c-8882-97b74768c9bd)  
+An screen to put the SMS of confirmation of the phone number
+ 
+### 5.8 DETAIL FOR EVENTS
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/22bfeea4-5fdd-4be2-8c1a-9f103564c8e2)
+
+Extra view created to made of it a mechanism of counters to know the interactions of the users with the different events
+
+## 6. FUNCTIONALITIES AND DETAILS OF EACH SPRINT UNTIL NOW
+### 6.A. Features
+
+
+
