@@ -64,7 +64,7 @@ After eliminating all those classes, the optimizations in terms of memory usage 
 
 
 ### 2. What is the distribution of people asking for lost items vs. people publishing found objects?
-In order to implement this BQ was necessary to fully implement the functionality of lost property. That means creating different menus for things that are lost and things that were found. With that in mind, we create the necessary extra vies and the extra collection in the database:
+In order to implement this BQ was necessary to fully implement the functionality of lost property. That means creating different menus for things that are lost and things that were found. With that in mind, we create the necessary extra views and the extra collection in the database:  
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/9433a045-a40e-41f3-a7f2-cf427764b7e8)
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/bbc31389-b0a1-4702-bf28-004e33dd9ebf)
   
