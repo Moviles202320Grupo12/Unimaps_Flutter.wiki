@@ -19,30 +19,37 @@ the app. For this you have to first evaluate the performance using the profiling
 before the micro-optimization implementation, then implement the optimization,
 finally use the profiling tool again to test the modified features.
 ### 2.1. Profiling before optimizations:
-![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/c1f04a88-7954-412c-83f0-835090b30345)
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/7ebd6eae-48de-49fe-be00-36e48a267f8a)
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/de04936f-b0dc-41e5-a453-cf09cbd62abd)
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/0a66b102-be8a-4362-817b-b2a822cbc42f)
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/af8a8ffd-9b4f-4a95-820d-2e861187882a)
-![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/4bf93a74-151b-4361-82d2-5c2d18c68bef)
-### 2.2 First Optimization: Flutter Lints Usage
-This optimizations is one of the recommended i the course slides. By including Flutter Lints, we guarantee that simple optimizations such as defining constant objects instead of dynamec objects are done during the coding stage. To use we add the library in the dependencies:
-![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/ece13910-0706-4f30-beee-cb879093b6b7)  
-Not optimized objects looks like:
-![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/d1ee0285-f63d-48c7-af3c-9d73afc24be4)  
-After adding const values to all the objects needed, the optimizations in terms of memory usage is significant, with an improvement of 1,3MB. This can be appreciated in the following image:
-![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/22659df7-a797-42eb-abc6-dde2d4cf6c25)
-### 2.3 Second optimization: Avoiding Overdrawing
-After been used for many tests, the code in the main menu corresponds to the last version that was useful for the other features, without taking into account possible overdrawing problems. These kind of problems were present there, as you can see in the image;
-![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/3cc5ffdd-b8e0-4487-869c-f7a7d58cbded)
-This image was taken using the GPU debug mode of the phone, in which, as stated in the slides of the course, the red color stated that the view has more than 4 overdrawn elements. but, why is this happening? in the code, we have the problem that many kind of objects are painted one over the other. Strating with an unnecessary GestureDetector, some containers, stack, columns and rows with no organization creates that problem, as can be seen in the snippet of code:
-![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/d18b761f-b455-4cb0-8920-8867f546c651)
-In consequence, the optimization implies that the app should only paint the necessary objects. After running some test, Using the Widget  SingleChildScrollView was enough to the buttons to be painted well in the screen. We also use a container to organize the buttons.
-![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/eaeaee33-a3ab-4682-ac5f-b23bf5c127ec)  
-After doing all of that, the main menu has a wonderful blue color in the GPU debugger that means only 1 object painted at the time:
-![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/13e83a9a-2919-4006-92fb-656794f1e8d8)
 
- 
+### 2.2 First Optimization: Flutter Lints Usage
+This optimizations is one of the recommended i the course slides. By including Flutter Lints, we guarantee that simple optimizations such as defining constant objects instead of dynamec objects are done during the coding stage. To use we add the library in the dependencies:  
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/ece13910-0706-4f30-beee-cb879093b6b7)    
+Not optimized objects looks like:  
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/d1ee0285-f63d-48c7-af3c-9d73afc24be4)    
+After adding const values to all the objects needed, the optimizations in terms of memory usage is significant, with an improvement of 1,3MB. This can be appreciated in the following image:  
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/4bf93a74-151b-4361-82d2-5c2d18c68bef)    
+
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/c1f04a88-7954-412c-83f0-835090b30345)
+
+### 2.3 Second optimization: Avoiding Overdrawing  
+After been used for many tests, the code in the main menu corresponds to the last version that was useful for the other features, without taking into account possible overdrawing problems. These kind of problems were present there, as you can see in the image:  
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/3cc5ffdd-b8e0-4487-869c-f7a7d58cbded)  
+This image was taken using the GPU debug mode of the phone, in which, as stated in the slides of the course, the red color stated that the view has more than 4 overdrawn elements. but, why is this happening? in the code, we have the problem that many kind of objects are painted one over the other. Strating with an unnecessary GestureDetector, some containers, stack, columns and rows with no organization creates that problem, as can be seen in the snippet of code:  
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/d18b761f-b455-4cb0-8920-8867f546c651)  
+In consequence, the optimization implies that the app should only paint the necessary objects. After running some test, Using the Widget  SingleChildScrollView was enough to the buttons to be painted well in the screen. We also use a container to organize the buttons.  
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/eaeaee33-a3ab-4682-ac5f-b23bf5c127ec)  
+After doing all of that, the main menu has a wonderful blue color in the GPU debugger that means only 1 object painted at the time:  
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/13e83a9a-2919-4006-92fb-656794f1e8d8)  
+### 2.3 Third optimization: Eliminating Not Used Resources:
+After 4 Sprints, there were files of code that were not actually used in the app, but there were loaded to the phont the moment we run the app. In consequence, and putting in practice the 11th optimization recommendation, we delete all the elements that were not used in the app. For example, to implement the functionality of the app map, we do several attemps we code remaining, as can be seen:
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/a9fffc69-76bc-4475-8845-b69eda20d8b0)
+So, we delete all those files. Given that the instruction is to show snippets of code, some of the code deleted is shown as follows:
+
+After adding const values to all the objects needed, the optimizations in terms of memory usage is significant, with an improvement of 1,3MB. This can be appreciated in the following image:  
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/22659df7-a797-42eb-abc6-dde2d4cf6c25)
 
 
 ## 3. Business questions relevant to the sprint 💼 
