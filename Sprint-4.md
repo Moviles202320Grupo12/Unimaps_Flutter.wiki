@@ -65,6 +65,9 @@ After eliminating all those classes, the optimizations in terms of memory usage 
 
 ### 2. What is the distribution of people asking for lost items vs. people publishing found objects?
 
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/dd00af27-22fd-47f9-879a-a2215306c577)
+
+
 
 ### 3. What kind of events are the most selected by users?
 
