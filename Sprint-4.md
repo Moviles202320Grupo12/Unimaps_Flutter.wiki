@@ -156,11 +156,27 @@ In order to give better recommendations to the users, we need to know which are 
 To stimulate touching the elements, wecode a simple UI with the details of the event
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/85fbfe63-7258-4b2a-a0ff-b48578c7d8aa)
 
+#### 4.3.1 QA #1: Concurrency/Multithreading: Futures Usage
+We cant know how many events may happen at once in the campus so it is not easy for us to know how many objects are going to be displayed. With tha in mind, we need to mana the the objects were displayed the moment they were ready without blocking the app. But, How can we do that? We handle the info with asynchronous functions htat works as a future. That means they will work and displyed the moment the processot is empty, and get to the view sorted, as follows:
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/33ce6f4e-d052-4dde-9c47-918f2bc6d4b4)
+
 #### 4.3.2 QA #2: Eventual Connectivity
 The connectivity management techniques in my application focused on keeping users informed about internet connectivity through signs or banners indicating deficiencies and possible disruptions in the correct visualization of content.
 These techniques were designed to visually signal users about any connectivity issues that could impact the proper display of content. I implemented banners or messages that appeared when inadequate connectivity was detected. These visual alerts notified users about potential problems such as slow, intermittent, or complete absence of internet connectivity, alerting them that content visualization might be affected.
 Beyond just alerting about connectivity problems, these signs provided information on potential solutions or actions users could take to improve their connection. This guidance might include checking network settings, switching to a more stable network, or trying again later when the connection is more reliable.
 This proactive communication strategy aimed not only to inform users about the current connection status but also to guide them on how to handle the situation to enhance their experience within the application.
+
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/5776afaa-480b-40b4-ba29-2d21018c97a3)  
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/da634234-0bf4-4b08-ab58-01b428d5fc2e)
+
+#### 4.3.3. Cache Management: Cache_Network_Image
+The cache strategy relies on utilizing the CacheNetworkImage library, which effectively caches the image if an internet connection is available. However, in the absence of internet connectivity, it resorts to searching for the resource in the device's RAM. As a last resort, if neither internet access nor a cached version in RAM is available, it displays a generic photo stored in the device's ROM.
+
+This approach optimizes image loading by first attempting to cache the image when online, ensuring quicker access and reduced loading times for subsequent requests. In scenarios where connectivity isn’t present, the library attempts to retrieve the image from the device's RAM, providing a seamless experience even when offline but with cached resources available.
+
+In situations where both internet access and cached resources in RAM aren’t accessible, a fallback generic photo stored in the device's ROM serves as a fail-safe, ensuring that users still receive a visual representation even under adverse conditions. This multi-tiered cache strategy aims to enhance user experience by prioritizing faster access, maintaining functionality in offline scenarios, and ensuring visual continuity in the absence of resources.
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/941c3d95-3c75-4e82-9ebd-e9785f1c5934)
+
 
 
 
@@ -170,12 +186,29 @@ As stated in the beginning of the wiki, we complemented the feature of lost prop
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/8962e91f-74fd-4429-8117-97228ed9270e)
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/2214906f-10f6-42ec-b759-b554564b1271)
   
+#### 4.4.1 QA #1: Local Storage
 
+We implement the Local Storage to handle specific Connectivity issues. Since the Found Property feature has a form to creates the new objects, it was possible to lost connection in the middle of a fulfillment. Taking that into account, we create a local database to temporary store the elements created without connection. First, we need the sqflite dependency to create the relational database in the phone:
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/877c3f9a-290d-4cbf-b32a-c067b569b3c1)  
+Arter that, we define the table of the database with the same columns as the documents in firebase:  
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/5c257572-8e68-4bb4-81d8-aedb853427ed)
+since we have that done, we change the form to fill the local database when needed. For that, we use the Visibility Widgets:  
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/c78712ef-06c6-455d-8805-db1d97620985)
+  
 #### 4.4.2 QA #2: Eventual Connectivity
 The connectivity management techniques in my application focused on keeping users informed about internet connectivity through signs or banners indicating deficiencies and possible disruptions in the correct visualization of content.
 These techniques were designed to visually signal users about any connectivity issues that could impact the proper display of content. I implemented banners or messages that appeared when inadequate connectivity was detected. These visual alerts notified users about potential problems such as slow, intermittent, or complete absence of internet connectivity, alerting them that content visualization might be affected.
 Beyond just alerting about connectivity problems, these signs provided information on potential solutions or actions users could take to improve their connection. This guidance might include checking network settings, switching to a more stable network, or trying again later when the connection is more reliable.
 This proactive communication strategy aimed not only to inform users about the current connection status but also to guide them on how to handle the situation to enhance their experience within the application.
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/6a4e3b8b-eea7-470c-9b1e-c0f9551e4a17)
+#### 4.4.3. Cache Management: Cache_Network_Image
+The cache strategy relies on utilizing the CacheNetworkImage library, which effectively caches the image if an internet connection is available. However, in the absence of internet connectivity, it resorts to searching for the resource in the device's RAM. As a last resort, if neither internet access nor a cached version in RAM is available, it displays a generic photo stored in the device's ROM.
+
+This approach optimizes image loading by first attempting to cache the image when online, ensuring quicker access and reduced loading times for subsequent requests. In scenarios where connectivity isn’t present, the library attempts to retrieve the image from the device's RAM, providing a seamless experience even when offline but with cached resources available.
+
+In situations where both internet access and cached resources in RAM aren’t accessible, a fallback generic photo stored in the device's ROM serves as a fail-safe, ensuring that users still receive a visual representation even under adverse conditions. This multi-tiered cache strategy aims to enhance user experience by prioritizing faster access, maintaining functionality in offline scenarios, and ensuring visual continuity in the absence of resources.
+
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/35c1bd6a-331c-49b2-a583-dca342ebb4da)
 
 
 
