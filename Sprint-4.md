@@ -237,8 +237,15 @@ To upload content, follow these steps:
 3. If you want to see a pdf, you must click the file and the app will show you the information.
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/72769799/2d9e1fe0-3116-44fa-b8d6-35d720d190a8)
 
+#### 4.5.1 Local Storage:
+We handle local storage by not showing the files unless they are downloaded in the phone, using the dependency for that, as can be seen:
+
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/e16d6f4d-ddfc-4d81-8f39-3bd13d2dd4b0)
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/364070b6-afc6-477c-bd12-2c5fc0e88540)
+
 #### 4.5.2 QA #2: Eventual Connectivity
 The connectivity management techniques in my application focused on keeping users informed about internet connectivity through signs or banners indicating deficiencies and possible disruptions in the correct visualization of content.
 These techniques were designed to visually signal users about any connectivity issues that could impact the proper display of content. I implemented banners or messages that appeared when inadequate connectivity was detected. These visual alerts notified users about potential problems such as slow, intermittent, or complete absence of internet connectivity, alerting them that content visualization might be affected.
 Beyond just alerting about connectivity problems, these signs provided information on potential solutions or actions users could take to improve their connection. This guidance might include checking network settings, switching to a more stable network, or trying again later when the connection is more reliable.
 This proactive communication strategy aimed not only to inform users about the current connection status but also to guide them on how to handle the situation to enhance their experience within the application.
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/f46ac763-55cf-4b11-b075-5a7c252e6aec)
