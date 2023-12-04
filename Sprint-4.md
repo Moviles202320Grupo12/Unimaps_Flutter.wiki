@@ -111,7 +111,22 @@ In the second Sprint, the only way to access the app was by making the email log
 It may seems like the process is even longer. That is the case just for the register. After that, login with the phone number is faster, using the button and the same views shown:
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/526988e2-6a00-40ce-b5d7-10e0a4b1f638)
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/f8d9a767-8f72-4c57-9974-c656d656cca1)
-![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/04acae97-992e-44ea-9651-57e34c076ed4)  
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/04acae97-992e-44ea-9651-57e34c076ed4)
+
+#### 4.1.1 QA #1: Concurrency/ Multithreading: Async Functions Usage
+
+In the process of verifying the phone number, the generation of the SMS can be made without taking into account the rest of the current processes of the app. That said, it is not necessary to wait for something in the app to happen to do the SMS generation.All the things mentions concludes in the usage of ASYNC functions in the feature, as shown:
+
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/cfa64548-efdc-48c4-a1df-57806a770585)
+  
+#### 4.1.2 QA #2: Eventual Connectivity
+The connectivity management techniques in my application focused on keeping users informed about internet connectivity through signs or banners indicating deficiencies and possible disruptions in the correct visualization of content.
+These techniques were designed to visually signal users about any connectivity issues that could impact the proper display of content. I implemented banners or messages that appeared when inadequate connectivity was detected. These visual alerts notified users about potential problems such as slow, intermittent, or complete absence of internet connectivity, alerting them that content visualization might be affected.
+Beyond just alerting about connectivity problems, these signs provided information on potential solutions or actions users could take to improve their connection. This guidance might include checking network settings, switching to a more stable network, or trying again later when the connection is more reliable.
+This proactive communication strategy aimed not only to inform users about the current connection status but also to guide them on how to handle the situation to enhance their experience within the application.
+
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/9eae0b3a-704a-4487-ad76-e374140541f1)
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/00cdfbcf-2212-421f-ba28-0b682ab99b77)
 
 
 ### 4.2 New Maps implementation: Waze integration:
@@ -119,14 +134,50 @@ In the last Sprints, the Map functionality consists in a Google Map plugin with 
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/3a0982c3-0e9e-4727-ba3c-d116ded93419)
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/e5d9cc75-f171-43b0-bda8-6e0d114942b3)
 
+
+#### 4.2.1 QA #1: Cache Management:
+
+In terms of cache, in this function it is particularly necessary to take care about the ways of spending it. One way to handle the usage of cache is by minimizing the consumption of it in images. But, how can we do that? We use the dependeny cache_manager and a function to transform the network heavy pictures into bytes files, that keeps the usage of cache beyond the normal waste, as can be seen:
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/cccaecd5-e157-4422-a2a0-4bd8b9d4b079)  
+
+#### 4.2.2 QA #2: Eventual Connectivity
+The connectivity management techniques in my application focused on keeping users informed about internet connectivity through signs or banners indicating deficiencies and possible disruptions in the correct visualization of content.
+These techniques were designed to visually signal users about any connectivity issues that could impact the proper display of content. I implemented banners or messages that appeared when inadequate connectivity was detected. These visual alerts notified users about potential problems such as slow, intermittent, or complete absence of internet connectivity, alerting them that content visualization might be affected.
+Beyond just alerting about connectivity problems, these signs provided information on potential solutions or actions users could take to improve their connection. This guidance might include checking network settings, switching to a more stable network, or trying again later when the connection is more reliable.
+This proactive communication strategy aimed not only to inform users about the current connection status but also to guide them on how to handle the situation to enhance their experience within the application.
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/abbb7fa7-b205-428b-b660-ab5e1dd85207)
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/13dbf074-4f89-4f2d-a85b-6c3ba6493407)  
+
+
 ### 4.3 Ranking of the most visited events:
 In order to give better recommendations to the users, we need to know which are the favorite events for them, and show also that information in the app. In consequence, we consider as necessary to measure how many times the users interact with each of the events shown in the feature. TO get to that goal, we need to count each of the taps done on each element. 
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/cf300b91-8f71-444f-95b4-43a86e73030c)
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/2428b9fd-a8ad-4cee-a8cd-5bf8ffe98893)  
 To stimulate touching the elements, wecode a simple UI with the details of the event
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/85fbfe63-7258-4b2a-a0ff-b48578c7d8aa)
+
+#### 4.3.2 QA #2: Eventual Connectivity
+The connectivity management techniques in my application focused on keeping users informed about internet connectivity through signs or banners indicating deficiencies and possible disruptions in the correct visualization of content.
+These techniques were designed to visually signal users about any connectivity issues that could impact the proper display of content. I implemented banners or messages that appeared when inadequate connectivity was detected. These visual alerts notified users about potential problems such as slow, intermittent, or complete absence of internet connectivity, alerting them that content visualization might be affected.
+Beyond just alerting about connectivity problems, these signs provided information on potential solutions or actions users could take to improve their connection. This guidance might include checking network settings, switching to a more stable network, or trying again later when the connection is more reliable.
+This proactive communication strategy aimed not only to inform users about the current connection status but also to guide them on how to handle the situation to enhance their experience within the application.
+
 
 
 ### 4.4 Found property
+As stated in the beginning of the wiki, we complemented the feature of lost property with a similar feature that allows the users to publich the things they are looking for. With that in mind, we made a new collection in the DB with the same structure as Lost Property, and we design a new GUI to display the elements shown on it, as we can see:
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/cd1cd8ca-508c-4578-9256-d0ee22640a51)
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/8962e91f-74fd-4429-8117-97228ed9270e)
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/2214906f-10f6-42ec-b759-b554564b1271)
+  
+
+#### 4.4.2 QA #2: Eventual Connectivity
+The connectivity management techniques in my application focused on keeping users informed about internet connectivity through signs or banners indicating deficiencies and possible disruptions in the correct visualization of content.
+These techniques were designed to visually signal users about any connectivity issues that could impact the proper display of content. I implemented banners or messages that appeared when inadequate connectivity was detected. These visual alerts notified users about potential problems such as slow, intermittent, or complete absence of internet connectivity, alerting them that content visualization might be affected.
+Beyond just alerting about connectivity problems, these signs provided information on potential solutions or actions users could take to improve their connection. This guidance might include checking network settings, switching to a more stable network, or trying again later when the connection is more reliable.
+This proactive communication strategy aimed not only to inform users about the current connection status but also to guide them on how to handle the situation to enhance their experience within the application.
+
+
 
 ### 4.5  Academic Content Submission System
 **The Academic Content Submission System (ACSS)** is a new feature, designed to facilitate the uploading and management of academic materials, such as documents, exams, and quizzes, throughout a student's university journey.
@@ -152,3 +203,9 @@ To upload content, follow these steps:
 
 3. If you want to see a pdf, you must click the file and the app will show you the information.
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/72769799/2d9e1fe0-3116-44fa-b8d6-35d720d190a8)
+
+#### 4.5.2 QA #2: Eventual Connectivity
+The connectivity management techniques in my application focused on keeping users informed about internet connectivity through signs or banners indicating deficiencies and possible disruptions in the correct visualization of content.
+These techniques were designed to visually signal users about any connectivity issues that could impact the proper display of content. I implemented banners or messages that appeared when inadequate connectivity was detected. These visual alerts notified users about potential problems such as slow, intermittent, or complete absence of internet connectivity, alerting them that content visualization might be affected.
+Beyond just alerting about connectivity problems, these signs provided information on potential solutions or actions users could take to improve their connection. This guidance might include checking network settings, switching to a more stable network, or trying again later when the connection is more reliable.
+This proactive communication strategy aimed not only to inform users about the current connection status but also to guide them on how to handle the situation to enhance their experience within the application.
