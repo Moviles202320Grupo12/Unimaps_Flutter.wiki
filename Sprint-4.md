@@ -120,8 +120,11 @@ In the last Sprints, the Map functionality consists in a Google Map plugin with 
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/e5d9cc75-f171-43b0-bda8-6e0d114942b3)
 
 ### 4.3 Ranking of the most visited events:
+In order to give better recommendations to the users, we need to know which are the favorite events for them, and show also that information in the app. In consequence, we consider as necessary to measure how many times the users interact with each of the events shown in the feature. TO get to that goal, we need to count each of the taps done on each element. 
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/cf300b91-8f71-444f-95b4-43a86e73030c)
-![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/2428b9fd-a8ad-4cee-a8cd-5bf8ffe98893)
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/2428b9fd-a8ad-4cee-a8cd-5bf8ffe98893)  
+To stimulate touching the elements, wecode a simple UI with the details of the event
+
 
 ### 4.4 Found property
 
