@@ -297,6 +297,59 @@ Extra view created to made of it a mechanism of counters to know the interaction
 
 ## 6. FUNCTIONALITIES AND DETAILS OF EACH SPRINT UNTIL NOW
 ### 6.A. Features
+#### SPRINT 2:
+* First version of the Map: GoogleMaps widget with a search bar
+* Pedometer[Walking Points]: First version not linked to backend
+* Authentication Feature: First Login with email
+* Main Menu: First Version
+#### SPRINT 3:
+* Coupons available for walking points: Connected to backend
+* Ranking of User by Walking Points: First version linked to backend
+* Authentication Feature: First Login with google
+* Lost Property: First Version linked to a remote DB
+* Events: First Version linked to a remote DB 
+* Tutors: First Version linked to a remote DB
+#### SPRINT 4: 
+* New way to login: Phone
+* New feature: Works Repository
+* New Ranking available for the user in the events feature
+* New Ranking available for the user in the tutors feature
+* Found Property: Complementing the most exciting feature
 
+### BQ'S
+#### SPRINT 2
+* [How long does it take for the user to specify the destination spot?](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/wiki/Sprint-2-%E2%80%90-Flutter#1-how-long-does-it-take-for-the-user-to-specify-the-destination-spot)
+* [What are the favorite features of the users?](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/wiki/Sprint-2-%E2%80%90-Flutter#2-what-are-the-favorite-features-of-the-users)
+* [How much time does it take to register in the app?](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/wiki/Sprint-2-%E2%80%90-Flutter#3-how-much-time-does-it-take-to-register-in-the-app)
+* [How much time does it take to publish something?](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/wiki/Sprint-2-%E2%80%90-Flutter#4-how-much-time-does-it-take-to-publish-something)
+#### SPRINT 3
+* [What is the operating system of the devices on which the application is installed?](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/wiki/SPRINT-3#1-what-is-the-operating-system-of-the-devices-on-which-the-application-is-installed)
+* [What is the average app usage time?](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/wiki/SPRINT-3#2-what-is-the-average-app-usage-time)
+* [Which is the most used way to log in?](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/wiki/SPRINT-3#3-which-is-the-most-used-way-to-log-in)
+* [How many coupons are claimed by users?](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/wiki/SPRINT-3#4-how-many-coupons-are-claimed-by-users)
 
+ #### SPRINT 4:
+[What are the tutors most searched for by users?](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/wiki/Sprint-4#1--what-are-the-tutors-most-searched-for-by-users)
+[What is the distribution of people asking for lost items vs. people publishing found objects?](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/wiki/Sprint-4#2-what-is-the-distribution-of-people-asking-for-lost-items-vs-people-publishing-found-objects)
+[What kind of events are the most selected by users?](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/wiki/Sprint-4#3-what-kind-of-events-are-the-most-selected-by-users)
+[How many users return to the app within a week of their initial download?](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/wiki/Sprint-4#4-how-many-users-return-to-the-app-within-a-week-of-their-initial-download)
 
+### EVENTUAL CONNECTIVITY STRATEGIES:
+* Implementation of Temporal Databases for saving the informtion uploaded to the app when there is no internet
+* Displaying banners to the users when the app changes the connectivity state or when it enter to a view without internet
+* Usage of Visibility objects to change the displayed elements in  moments of struggle of internet
+* Implementation of method to replace the network images with local default images when needed
+
+### LOCAL STORAGE STRATEGIES:
+* FOR WALKING POINTS: Since it does not have any complex or heavy objects such as photos, we keep a database with the last version available of the information in the internet
+* FOR LOST & FOUND PROPERTY: Since it does waste space with images, we only have a temporary DB that releases its content as soon as possible
+* FOR WORKS REPOSITORY: Files are to large to keep them in cache, so it is necessary to download them to visualize the content
+
+### CONCURRENCY/MULTITHREADING
+* Asynchronous functions usage: Especially when using the external services and in all the others cases when an activity can get done without waiting for anything to happen in the app
+* Futures usage: Used specially for interactions with the Firebase database, Futures keeps it possible to do computing expensive operations and long operations. That said, the futures work, "as fast as they could" but they only work if the processor is not busy with come other stuff
+
+### CACHING STRATEGIES
+We handle the usage of cache by the manipulations of two dependencies in Flutter:
+* Cache Manager: Used in the maps, gives the opportunity to optimize the space wasted by images. For that purpose, the library trnasforms the photos into byte files and change dimensions.
+* Cache Network Image: Used in all the features with image storage and deployment. It give the programmer the opportunity to decide where did they get a photo from, and if saving it in cache or not
