@@ -316,7 +316,6 @@ Extra view created to made of it a mechanism of counters to know the interaction
 * New Ranking available for the user in the events feature
 * New Ranking available for the user in the tutors feature
 * Found Property: Complementing the most exciting feature
-* New way to login: Facebook
 
 ### BQ'S
 #### SPRINT 2
