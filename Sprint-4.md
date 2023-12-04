@@ -102,7 +102,30 @@ This was calculated using multiple choice questions for the 20 users, where we a
 The line graph above visualizes the user retention over a week after initial download. As the graph indicates, there is a downward trend in the number of users returning to the app with each subsequent day. By day 7, the retention is at 6 users, equating to a 30% retention rate from the original 20 users. 
 
 ## 4. New Features
+### 4.1 New way to Login: Phone Number
+In the second Sprint, the only way to access the app was by making the email login. Later, in the second Sprint we implement the Google Login. For this sprint, we implement login with phone. Here are some things that needs to be stated: Phone authentication works as A2P in uniandes accounts when it was first implemented. It is optional for the user, not all accounts has the phone login activated. to activate it, it is necessary to register with the phone. In consequence, it was necessary to create new views for this implementation, also taking into account that the phone numbers are confirmed by sending a SMS code:
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/15727e86-79c7-4edd-8437-0d4aaa2b4e2a)
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/2252461e-faf4-4451-ab76-51ba0cbcd761)
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/73249eb3-fc1b-4612-a78c-9bae7bb8dadc)
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/ae4c63da-1d97-4901-b49f-9f2f5d967050)  
+It may seems like the process is even longer. That is the case just for the register. After that, login with the phone number is faster, using the button and the same views shown:
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/526988e2-6a00-40ce-b5d7-10e0a4b1f638)
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/f8d9a767-8f72-4c57-9974-c656d656cca1)
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/04acae97-992e-44ea-9651-57e34c076ed4)  
 
+
+### 4.2 New Maps implementation: Waze integration:
+In the last Sprints, the Map functionality consists in a Google Map plugin with a searcher. Now, we understand that this kind of map can be not as useful as we want. Specificly, for the case of newcomers, it could be possible that the results from the search where not what they wanted, or maybe they dont knoew the name of a specific building. That's why we decide to make a interactive map that allows the users to see in photos how each of the buildings are in photos and where are them. So, when the user decide which building needs to visitt the app gets him to the best route to get there according to Waze, an external service. That way, we consume the 2 best maps providers.  
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/3a0982c3-0e9e-4727-ba3c-d116ded93419)
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/e5d9cc75-f171-43b0-bda8-6e0d114942b3)
+
+### 4.3 Ranking of the most visited events:
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/cf300b91-8f71-444f-95b4-43a86e73030c)
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/2428b9fd-a8ad-4cee-a8cd-5bf8ffe98893)
+
+### 4.4 Found property
+
+### 4.5  Academic Content Submission System
 **The Academic Content Submission System (ACSS)** is a new feature, designed to facilitate the uploading and management of academic materials, such as documents, exams, and quizzes, throughout a student's university journey.
 
 #### **How It Works**
