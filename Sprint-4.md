@@ -91,6 +91,12 @@ And in the browsers it looks like this:
 
 
 ### 3. What kind of events are the most selected by users?
+To answer this question is important to say that is necessary to know exactly ho many people interact with each event objesct, thats why we put counters on them so that the complete informatiion is in Firebase, as follows, 
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/8c0e8c7d-281e-4c41-862e-e073e3678832)
+After that, we use tha API Key for web apps made in Firebase to display a bar chart of those interaction in a web page, as follows:
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/2a7e7a04-f378-4a1c-a937-b643f9300bbb)
+And the final result is the following:
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/1eb2c358-4eab-478b-a1b9-77e246296c2c)
 
 
 ### 4. How many users return to the app within a week of their initial download?
