@@ -64,7 +64,19 @@ After eliminating all those classes, the optimizations in terms of memory usage 
 
 ## 3. Business questions relevant to the sprint 💼 
 
-### 1.  Is the time between searching for a route and it being available more than the goal time (10 seconds)?
+### 1.  What are the tutors most searched for by users?
+To answer this question is important to say that is necessary to know exactly ho many people call or contect each of the tutors, thats why we put counters on them so that the complete information is in Firebase, as follows: 
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/d322ba3b-6c38-49ab-bdbe-776d74347148)
+
+After that, we use the API Key for web apps made in Firebase to display a bar chart of those interaction in a web page, as follows:  
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/eb3e81c8-4f8a-4843-9750-ee81eef83624)
+
+And the final result is the following:  
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/19087249-62af-491c-b18b-a09f2b7731e1)
+Finally, we also implement a view in the phone to be able to see this ranking:
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/ad3b5e5e-0b2e-477a-a577-3a51a3dabb7f)
+
+
 
 
 ### 2. What is the distribution of people asking for lost items vs. people publishing found objects?
@@ -143,14 +155,14 @@ In the last Sprints, the Map functionality consists in a Google Map plugin with 
 
 #### 4.2.1 QA #1: Cache Management:
 
-In terms of cache, in this function it is particularly necessary to take care about the ways of spending it. One way to handle the usage of cache is by minimizing the consumption of it in images. But, how can we do that? We use the dependeny cache_manager and a function to transform the network heavy pictures into bytes files, that keeps the usage of cache beyond the normal waste, as can be seen:
+In terms of cache, in this function it is particularly necessary to take care about the ways of spending it. One way to handle the usage of cache is by minimizing the consumption of it in images. But, how can we do that? We use the dependeny cache_manager and a function to transform the network heavy pictures into bytes files, that keeps the usage of cache beyond the normal waste, as can be seen:  
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/cccaecd5-e157-4422-a2a0-4bd8b9d4b079)  
 
 #### 4.2.2 QA #2: Eventual Connectivity
 The connectivity management techniques in my application focused on keeping users informed about internet connectivity through signs or banners indicating deficiencies and possible disruptions in the correct visualization of content.
 These techniques were designed to visually signal users about any connectivity issues that could impact the proper display of content. I implemented banners or messages that appeared when inadequate connectivity was detected. These visual alerts notified users about potential problems such as slow, intermittent, or complete absence of internet connectivity, alerting them that content visualization might be affected.
 Beyond just alerting about connectivity problems, these signs provided information on potential solutions or actions users could take to improve their connection. This guidance might include checking network settings, switching to a more stable network, or trying again later when the connection is more reliable.
-This proactive communication strategy aimed not only to inform users about the current connection status but also to guide them on how to handle the situation to enhance their experience within the application.
+This proactive communication strategy aimed not only to inform users about the current connection status but also to guide them on how to handle the situation to enhance their experience within the application.  
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/abbb7fa7-b205-428b-b660-ab5e1dd85207)
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/13dbf074-4f89-4f2d-a85b-6c3ba6493407)  
 
@@ -159,7 +171,7 @@ This proactive communication strategy aimed not only to inform users about the c
 In order to give better recommendations to the users, we need to know which are the favorite events for them, and show also that information in the app. In consequence, we consider as necessary to measure how many times the users interact with each of the events shown in the feature. TO get to that goal, we need to count each of the taps done on each element. 
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/cf300b91-8f71-444f-95b4-43a86e73030c)
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/2428b9fd-a8ad-4cee-a8cd-5bf8ffe98893)  
-To stimulate touching the elements, wecode a simple UI with the details of the event
+To stimulate touching the elements, wecode a simple UI with the details of the event  
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/85fbfe63-7258-4b2a-a0ff-b48578c7d8aa)
 
 #### 4.3.1 QA #1: Concurrency/Multithreading: Futures Usage
@@ -194,7 +206,7 @@ As stated in the beginning of the wiki, we complemented the feature of lost prop
   
 #### 4.4.1 QA #1: Local Storage
 
-We implement the Local Storage to handle specific Connectivity issues. Since the Found Property feature has a form to creates the new objects, it was possible to lost connection in the middle of a fulfillment. Taking that into account, we create a local database to temporary store the elements created without connection. First, we need the sqflite dependency to create the relational database in the phone:
+We implement the Local Storage to handle specific Connectivity issues. Since the Found Property feature has a form to creates the new objects, it was possible to lost connection in the middle of a fulfillment. Taking that into account, we create a local database to temporary store the elements created without connection. First, we need the sqflite dependency to create the relational database in the phone:  
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/877c3f9a-290d-4cbf-b32a-c067b569b3c1)  
 Arter that, we define the table of the database with the same columns as the documents in firebase:  
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/5c257572-8e68-4bb4-81d8-aedb853427ed)
