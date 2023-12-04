@@ -353,3 +353,5 @@ Extra view created to made of it a mechanism of counters to know the interaction
 We handle the usage of cache by the manipulations of two dependencies in Flutter:
 * Cache Manager: Used in the maps, gives the opportunity to optimize the space wasted by images. For that purpose, the library trnasforms the photos into byte files and change dimensions.
 * Cache Network Image: Used in all the features with image storage and deployment. It give the programmer the opportunity to decide where did they get a photo from, and if saving it in cache or not
+
+### Ethics component video:
