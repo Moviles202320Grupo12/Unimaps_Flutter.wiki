@@ -57,6 +57,10 @@ So, we delete all those files. Given that the instruction is to show snippets of
 After eliminating all those classes, the optimizations in terms of memory usage is significant, with an improvement of 1,3MB. This can be appreciated in the following image:  
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/22659df7-a797-42eb-abc6-dde2d4cf6c25)
 
+### 2.5. Minimizing tha size of the apk.
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/32e89824-ef98-48ef-976d-73ef1120041a)
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/debed3de-7ced-4bde-b56f-cfdf36765a64)
+
 
 ## 3. Business questions relevant to the sprint 💼 
 
