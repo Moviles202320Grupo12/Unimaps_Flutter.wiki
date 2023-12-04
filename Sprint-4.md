@@ -329,10 +329,10 @@ Extra view created to made of it a mechanism of counters to know the interaction
 * [How many coupons are claimed by users?](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/wiki/SPRINT-3#4-how-many-coupons-are-claimed-by-users)
 
  #### SPRINT 4:
-[What are the tutors most searched for by users?](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/wiki/Sprint-4#1--what-are-the-tutors-most-searched-for-by-users)
-[What is the distribution of people asking for lost items vs. people publishing found objects?](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/wiki/Sprint-4#2-what-is-the-distribution-of-people-asking-for-lost-items-vs-people-publishing-found-objects)
-[What kind of events are the most selected by users?](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/wiki/Sprint-4#3-what-kind-of-events-are-the-most-selected-by-users)
-[How many users return to the app within a week of their initial download?](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/wiki/Sprint-4#4-how-many-users-return-to-the-app-within-a-week-of-their-initial-download)
+* [What are the tutors most searched for by users?](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/wiki/Sprint-4#1--what-are-the-tutors-most-searched-for-by-users)
+* [What is the distribution of people asking for lost items vs. people publishing found objects?](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/wiki/Sprint-4#2-what-is-the-distribution-of-people-asking-for-lost-items-vs-people-publishing-found-objects)
+* [What kind of events are the most selected by users?](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/wiki/Sprint-4#3-what-kind-of-events-are-the-most-selected-by-users)
+* [How many users return to the app within a week of their initial download?](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/wiki/Sprint-4#4-how-many-users-return-to-the-app-within-a-week-of-their-initial-download)
 
 ### EVENTUAL CONNECTIVITY STRATEGIES:
 * Implementation of Temporal Databases for saving the informtion uploaded to the app when there is no internet
