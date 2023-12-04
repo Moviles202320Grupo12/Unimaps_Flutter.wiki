@@ -64,8 +64,25 @@ After eliminating all those classes, the optimizations in terms of memory usage 
 
 
 ### 2. What is the distribution of people asking for lost items vs. people publishing found objects?
+In order to implement this BQ was necessary to fully implement the functionality of lost property. That means creating different menus for things that are lost and things that were found. With that in mind, we create the necessary extra vies and the extra collection in the database:
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/9433a045-a40e-41f3-a7f2-cf427764b7e8)
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/bbc31389-b0a1-4702-bf28-004e33dd9ebf)
+  
 
-![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/dd00af27-22fd-47f9-879a-a2215306c577)
+
+In consequence, the way to produce more value out of this question is by counting the elements on each of the collections of the database:
+
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/ee93dd8d-6933-4176-8a00-ea5285c23869)
+    
+But, how to show the information? We tought that showing a pie chart could be useful to understand the usage of the both sections, so we code a web app to display the info, the code of the app can be found in the repository, but is also show here:
+First, we create the app with npm and get the credentials:  
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/1433531e-db7d-4019-b106-5f5472ee10f2)
+
+Finally we display the information
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/9bd4e133-d5a1-4da4-b420-fe18f5e9783f)
+  
+And in the browsers it looks like this:
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/dbd0297c-e5f7-41ec-bc9b-41496f670996)
 
 
 
