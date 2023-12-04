@@ -273,15 +273,13 @@ For this sprint We also implemented login with phone. But we thought that also l
 
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/69768847/61146c3d-4739-45be-9709-b11e45ec8402)
 
-Now, with that enabled, we created a developer account in meta for developers, so taht we could use the new feature properly in the app: 
+Now, with that enabled, we created a developer account in meta for developer. Developers can use Meta for Developers to integrate social features into their applications. This includes allowing users to log in using their Facebook credentials, share content, and interact with friends within the app. With this, we could use the new feature properly in the app: 
 
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/69768847/7740e0b7-68ca-4946-9c52-8523eafdd842)
 
 Meta for developers could give us a lot of options for different functionalities going into the future with the app, but for now we select the log in with Facebook feature:
 
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/69768847/cbf89b27-9add-41cb-a321-1268330b095c)
-
-
 
 #### 4.6.1 QA #1: Concurrency/ Multithreading: Async Functions Usage
 
