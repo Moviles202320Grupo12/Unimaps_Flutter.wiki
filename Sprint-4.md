@@ -356,4 +356,4 @@ We handle the usage of cache by the manipulations of two dependencies in Flutter
 * Cache Network Image: Used in all the features with image storage and deployment. It give the programmer the opportunity to decide where did they get a photo from, and if saving it in cache or not
 
 ### Ethics component video:
-https://www.youtube.com/watch?v=hu_5dx0w5p4
+https://www.youtube.com/watch?v=u50D10MVa0Q
