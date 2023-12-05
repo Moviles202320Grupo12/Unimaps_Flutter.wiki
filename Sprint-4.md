@@ -59,6 +59,8 @@ After eliminating all those classes, the optimizations in terms of memory usage 
 ### 2.5. Minimizing tha size of the apk.
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/32e89824-ef98-48ef-976d-73ef1120041a)
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/debed3de-7ced-4bde-b56f-cfdf36765a64)
+Afeter eliminating unnecesary snippets of codes and files, we achieve an improvement of 0,1MB, as can be seen:  
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/cfffa233-9d7e-4b36-aa24-613a9843e478)
 
 
 ## 3. Business questions relevant to the sprint 💼 
@@ -368,6 +370,17 @@ https://www.youtube.com/watch?v=u50D10MVa0Q
 3. The app does not allow scrolling down in some views when the orientation is set to horizontal: There was a mistake from us allowing the user to turn the phone, so for this sprint we blocked that
 4. The "Create account" button on the second login view does not work: That was a bug, clearly,but we tought that maybe it could be useless a second create account button since the user just choose not to do it a seconds ago, so for this sprint we deleted it.
 5. Google authentication shows an error message:for this Sprint we changed it for a completely functional phone login.
-6. The forgot password section shows errors. 
+6. The forgot password section shows errors: We cant manage the problem, so we delete the option 
 7. The guest mode map has the ML preselected, but it does not show it: Map was completely changed and imporve the response, now is connected to Waze.   8. The user cannot see what they are typing when they try to perform a search.
-9. The search does not complete. 10.        The app does not show an error message when the user tries to sign up with incorrect information. 11.        The password is displayed without being hidden. 12.        The app displays a message that the password should be stronger, but it does not specify what the user should do to make it stronger. 13.        The length of the name or email address is not limited. 14.        The user cannot log out of the app after they have logged in. 15.        There are no map functionalities after the user logs in, and they are directed to another login view. 16.        The user cannot report a lost object because the photo does not load, and a lost object cannot be reported without a photo. 17.        The user cannot add a tutor without adding an image, but the app does not allow them to add an image. 18.        The user cannot edit their profile. 19.        The number of steps increases by 1 every time the user enters the walking points section. 20.        The "Back" button displays a message asking the user if they are sure they want to exit the view, but pressing the button again exits the app.
+9. The search does not complete: Search is now available in lost property, the other ones were eliminated given that were not considered necessary 
+10. The app does not show an error message when the user tries to sign up with incorrect information: We configure limits to the legth of ueser name and email.
+11. The password is displayed without being hidden: that was for the sign up and we solve the problem 
+12. The app displays a message that the password should be stronger, but it does not specify what the user should do to make it stronger: we dont think that is a bug, is almost common sense the ways to strenght a password
+13. The length of the name or email address is not limited: Problem solved for this sprint 
+14. The user cannot log out of the app after they have logged in: The button of logout is fixed 
+15. There are no map functionalities after the user logs in, and they are directed to another login view: The Map functionality change completely, problem solved
+16. The user cannot report a lost object because the photo does not load, and a lost object cannot be reported without a photo: The problem is that the image takes a little bit in load, so just wait for it[we also put a banner asking for that] 
+17. The user cannot add a tutor without adding an image, but the app does not allow them to add an image: The problem is that the image takes a little bit in load, so just wait for it[we also put a banner asking for that] 
+18. The user cannot edit their profile: We delete the option given that we dont find the problem :/ 
+19. The number of steps increases by 1 every time the user enters the walking points section: That is the only way for the feature to work, so the bug remains the same this sprint
+20. The "Back" button displays a message asking the user if they are sure they want to exit the view, but pressing the button again exits the app: We dont find this issue, if you come accross with it again please let us know where.
