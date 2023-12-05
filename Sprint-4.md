@@ -58,8 +58,8 @@ After eliminating all those classes, the optimizations in terms of memory usage 
 
 ### 2.5. Minimizing tha size of the apk.
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/32e89824-ef98-48ef-976d-73ef1120041a)
-![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/debed3de-7ced-4bde-b56f-cfdf36765a64)
-Afeter eliminating unnecesary snippets of codes and files, we achieve an improvement of 0,1MB, as can be seen:  
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/debed3de-7ced-4bde-b56f-cfdf36765a64)  
+After eliminating unnecesary snippets of codes and files, we achieve an improvement of 0,1MB, as can be seen:  
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/cfffa233-9d7e-4b36-aa24-613a9843e478)
 
 
